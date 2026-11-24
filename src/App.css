@@ -77,3 +77,66 @@ button {
 button:hover {
   background: #566361;
 }
+
+
+/* Chat page */
+
+.chat-page {
+  background: #EAE6DA;
+  margin-top: 25px;
+  padding: 35px;
+  border-radius: 8px;
+}
+
+.chat-page h2 {
+  text-align: center;
+  color: #566361;
+}
+
+.chat-window {
+  background: #D1CCBD;
+  min-height: 250px;
+  padding: 20px;
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-radius: 8px;
+}
+
+.bot {
+  background: #B8B298;
+  padding: 12px;
+  border-radius: 8px;
+  align-self: flex-start;
+  max-width: 80%;
+}
+
+.user {
+  background: #566361;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  align-self: flex-end;
+  max-width: 80%;
+}
+
+.chat-page form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.chat-page input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #B8B298;
+  border-radius: 5px;
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .chat-page {
+    padding: 20px;
+  }
+}

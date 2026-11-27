@@ -21,7 +21,8 @@ body {
 }
 
 .app {
-  max-width: 900px;
+  width: 900px;
+  max-width: calc(100% - 20px);
   margin: 40px auto;
   padding: 25px;
   background: #B8B298;
@@ -173,6 +174,9 @@ button:hover {
   min-width: 0;
   max-width: 75%;
   overflow-wrap: anywhere;
+  width: auto;
+  white-space: normal;
+  box-sizing: border-box;
 }
 
 /*Bot message styling*/
@@ -182,7 +186,6 @@ button:hover {
   padding: 15px 18px;
   border-radius: 12px 12px 12px 2px;
   align-self: flex-start;
-  max-width: 75%;
   line-height: 1.6;
 }
 

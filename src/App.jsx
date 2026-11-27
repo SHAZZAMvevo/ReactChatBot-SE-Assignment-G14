@@ -7,6 +7,7 @@ function App() {
   const [messages, setMessages] = useState([]);
   const [userInput, setUserInput] = useState("");
   const [selectedTopic, setSelectedTopic] = useState("");
+  const [isThinking, setIsThinking] = useState(false);
 
   // question pool
   const questions = [
@@ -34,7 +35,8 @@ function App() {
     setMessages([
       {
         sender: "bot",
-        text: "Welcome! What would you like to know about " + topic + "?"
+        text: "Welcome! What would you like to know about " + topic + "?",
+        time: new Date()
       }
     ]);
     setPage("chat");
@@ -44,13 +46,28 @@ function App() {
   function handleQuestion(question) {
     setMessages((previous) => [
       ...previous,
-      { sender: "user", text: question },
-      {
-        sender: "bot",
-        text: responses[question] ||
-          "I can help you explore Marco's life, career and recipes."
-      }
+      { 
+        sender: "user", 
+        text: question, 
+        time: new Date()
+       },
     ]);
+
+    setIsThinking(true);
+    setTimeout(() => {
+      setMessages((previous) => [
+        ...previous,
+        {
+          sender: "bot",
+          text: responses[question] ||
+            "I can help you explore Marco's life, career and recipes.",
+          time: new Date()
+        }
+      ]);
+
+      setIsThinking(false);
+    }, 1500);
+   
   }
 
   // send message function
@@ -70,11 +87,13 @@ function App() {
     setMessages([
       {
         sender: "bot",
-        text: "Welcome back! What would you like to know about Marco Pierre White?"
+        text: "Welcome back! What would you like to know about Marco Pierre White?",
+        time: new Date()
       }
     ]);
   }
 
+  //main page
   return (
     <div className="app">
 
@@ -128,9 +147,16 @@ function App() {
 
         <main className="chat-page">
 
-          <button onClick={() => setPage("home")}>
-            Back to Home
-          </button>
+          <div className="chat-navigation">
+            <button onClick={() => setPage("home")}>
+              Back to Home
+            </button>
+
+            <button onClick={restartChat}>
+              Restart Conversation
+            </button>
+          </div>
+
           <h1 />
           <h2>{selectedTopic}</h2>
 
@@ -138,8 +164,21 @@ function App() {
             {messages.map((message, index) => (
               <div key={index} className={`message ${message.sender}`}>
                 {message.text}
+                <span className="message-time">
+                  {message.time.toLocaleTimeString([], {
+                    hour: "2-digit",
+                    minute: "2-digit"
+                  })}
+                </span>
               </div>
             ))}
+            {isThinking && (
+              <div className="message bot typing-indicator">
+                <span> </span>
+                <span> </span>
+                <span> </span>
+              </div>
+            )}
           </div>
 
           <div className="options">
@@ -163,10 +202,6 @@ function App() {
 
             <button type="submit">Send</button>
           </form>
-
-          <button onClick={restartChat}>
-            Restart Conversation
-          </button>
 
         </main>
 

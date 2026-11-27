@@ -92,6 +92,23 @@ function App() {
             Explore the life, career, and recipes of the legendary chef.
           </p>
 
+          <div className="decorative-divider">
+          <svg
+            className="chef-hat"
+            viewBox="0 0 24 24"
+            width="38"
+            height="38"
+            fill="none"
+            stroke="#737B4C"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <path d="M6 13.87A4 4 0 0 1 6.34 6.5a6 6 0 0 1 11.32 0A4 4 0 0 1 18 13.87V21H6Z" />
+            <path d="M6 17h12" />
+          </svg>
+          </div>
+
           <p>What would you like to explore?</p>
 
           <div className="options">
@@ -114,7 +131,7 @@ function App() {
           <button onClick={() => setPage("home")}>
             Back to Home
           </button>
-
+          <h1 />
           <h2>{selectedTopic}</h2>
 
           <div className="chat-window">

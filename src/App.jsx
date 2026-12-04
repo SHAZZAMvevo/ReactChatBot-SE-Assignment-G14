@@ -19,10 +19,10 @@ function App() {
   // responses for the questions
   const responses = {
     "Tell me about Anthony's early life":
-      "Anthony Bourdain was born on June 25th, 1956 in Manhattan. He developed an interest in cooking at a young age from a hilday in France.",
+      "Anthony Bourdain was born on June 25th, 1956 in Manhattan. He developed an interest in cooking at a young age from a holiday in France.",
 
     "What was Anthony best known for?":
-      "Anthony became renowned for his transparent view of the culinary world, and his disdain for the commercialisation of cookingS.",
+      "Anthony became renowned for his transparent view of the culinary world, and his disdain for the commercialisation of cookings.",
 
     "Show me a recipe":
       "Let's explore a recipe inspired by Anthony Bourdain's travels. What would you like to cook?"
@@ -60,7 +60,7 @@ function App() {
         {
           sender: "bot",
           text: responses[question] ||
-            "I can help you explore Marco's life, career and recipes.",
+            "I can help you explore Anthony's life, career and recipes.",
           time: new Date()
         }
       ]);
@@ -87,7 +87,7 @@ function App() {
     setMessages([
       {
         sender: "bot",
-        text: "Welcome back! What would you like to know about Marco Pierre White?",
+        text: "Welcome back! What would you like to know about Anthony Bourdain?",
         time: new Date()
       }
     ]);
@@ -98,17 +98,17 @@ function App() {
     <div className="app">
 
       <header className="header">
-        <h1>Marco Pierre White</h1>
+        <h1>Anthony Bourdain</h1>
         <p>An interactive experience</p>
       </header>
 
       {page === "home" ? (
 
         <main className="welcome">
-          <h2>Welcome to the Marco Pierre White Experience</h2>
+          <h2>Welcome to the Anthony Bourdain Experience</h2>
 
           <p>
-            Explore the life, career, and recipes of the legendary chef.
+            Explore the life, career, and recipes of the legendary chef and Writer.
           </p>
 
           <div className="decorative-divider">
@@ -132,12 +132,12 @@ function App() {
 
           <div className="options">
 
-            <button onClick={() => openChat("Marco's life and career")}>
-              Get to know Marco
+            <button onClick={() => openChat("Anthony's life and career")}>
+              Get to know Anthony
             </button>
 
-            <button onClick={() => openChat("Marco's Recipes")}>
-              Explore Marco's Recipes
+            <button onClick={() => openChat("Anthony's Favourite Recipes")}>
+              Explore Anthony's Recipes
             </button>
 
           </div>
@@ -197,7 +197,7 @@ function App() {
               type="text"
               value={userInput}
               onChange={(event) => setUserInput(event.target.value)}
-              placeholder="Ask Marco a question here..."
+              placeholder="Ask Anthony a question here..."
             />
 
             <button type="submit">Send</button>

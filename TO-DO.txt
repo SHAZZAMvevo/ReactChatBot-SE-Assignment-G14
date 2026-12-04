@@ -1,6 +1,6 @@
 FrontEnd:
     - Routes for pages (Home, Recipes, About)
-    - 
+    - Autoscroll on chat when new messages appear
     - 
     - 
     - 

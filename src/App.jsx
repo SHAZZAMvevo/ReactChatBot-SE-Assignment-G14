@@ -1,5 +1,5 @@
 
-import { useState } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import './App.css'
 
 function App() {
@@ -8,6 +8,15 @@ function App() {
   const [userInput, setUserInput] = useState("");
   const [selectedTopic, setSelectedTopic] = useState("");
   const [isThinking, setIsThinking] = useState(false);
+  const chatWindowRef = useRef(null);
+  const bottomRef = useRef(null);
+
+  useEffect(() => {
+    bottomRef.current?.scrollIntoView({
+      behaviour: "smooth",
+      block: "end"
+    });
+  } , [messages, isThinking]);
 
   // question pool
   const questions = [
@@ -108,7 +117,7 @@ function App() {
           <h2>Welcome to the Anthony Bourdain Experience</h2>
 
           <p>
-            Explore the life, career, and recipes of the legendary chef and Writer.
+            Explore the life, career, and recipes of the legendary Chef and Writer.
           </p>
 
           <div className="decorative-divider">
@@ -160,7 +169,7 @@ function App() {
           <h1 />
           <h2>{selectedTopic}</h2>
 
-          <div className="chat-window">
+          <div className="chat-window" ref={chatWindowRef}>
             {messages.map((message, index) => (
               <div key={index} className={`message ${message.sender}`}>
                 {message.text}
@@ -179,7 +188,11 @@ function App() {
                 <span> </span>
               </div>
             )}
+
+            <div ref={bottomRef}></div>
+            
           </div>
+        
 
           <div className="options">
             {questions.map((question) => (

@@ -1,7 +1,25 @@
 FrontEnd:
-    - Routes for pages (Home, Recipes, About)
+    - Routes for pages (Home, Recipes, ?Travel?, About)
     - Autoscroll on chat when new messages appear
-    - 
+    - Accessibility:
+        > Large Text
+        > Alternative Colours
+        > On Screen Reader?
+        > Simplified Layout?
+        > Keyboard based functionality
+        > Limited flashing elements (siezure risk)
+        > Easily Navigatable 
+        > Ensure it can be reliably understood by all ages, as well as assitive technology (on screen readers)
+        > Browser resizing
+        > Screen Magnification
+        > Captions for images
+        How:
+            = Semantic HTML
+            = Documents Title
+            = UseEffect(s)
+            = Ensuring Focus (and Easy Keyboard Focus)
+            
+
     - 
     - 
 

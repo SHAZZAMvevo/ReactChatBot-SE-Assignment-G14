@@ -1,0 +1,21 @@
+FrontEnd:
+    - Routes for pages (Home, Recipes, About)
+    - 
+    - 
+    - 
+    - 
+
+BackEnd:
+    - Data Storage (json)
+    - 
+    - 
+    - 
+    - 
+
+Report:
+    - Update report to reflect design changes
+    - Anthony Bourdain?
+    - 
+    - 
+    - 
+

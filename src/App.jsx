@@ -1,122 +1,214 @@
+
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [page, setPage] = useState("home");
+  const [messages, setMessages] = useState([]);
+  const [userInput, setUserInput] = useState("");
+  const [selectedTopic, setSelectedTopic] = useState("");
+  const [isThinking, setIsThinking] = useState(false);
 
+  // question pool
+  const questions = [
+    "Tell me about Anthony's early life",
+    "What are some of Anthony's major achievements?",
+    "Show me a recipe",
+  ];
+
+  // responses for the questions
+  const responses = {
+    "Tell me about Anthony's early life":
+      "Anthony Bourdain was born on June 25th, 1956 in Manhattan. He developed an interest in cooking at a young age from a hilday in France.",
+
+    "What was Anthony best known for?":
+      "Anthony became renowned for his transparent view of the culinary world, and his disdain for the commercialisation of cookingS.",
+
+    "Show me a recipe":
+      "Let's explore a recipe inspired by Anthony Bourdain's travels. What would you like to cook?"
+  };
+
+  // chatbot functions
+
+  function openChat(topic) {
+    setSelectedTopic(topic);
+    setMessages([
+      {
+        sender: "bot",
+        text: "Welcome! What would you like to know about " + topic + "?",
+        time: new Date()
+      }
+    ]);
+    setPage("chat");
+  }
+
+  // handle question function
+  function handleQuestion(question) {
+    setMessages((previous) => [
+      ...previous,
+      { 
+        sender: "user", 
+        text: question, 
+        time: new Date()
+       },
+    ]);
+
+    setIsThinking(true);
+    setTimeout(() => {
+      setMessages((previous) => [
+        ...previous,
+        {
+          sender: "bot",
+          text: responses[question] ||
+            "I can help you explore Marco's life, career and recipes.",
+          time: new Date()
+        }
+      ]);
+
+      setIsThinking(false);
+    }, 1500);
+   
+  }
+
+  // send message function
+  function sendMessage(event) {
+    event.preventDefault();
+
+    if (userInput.trim() === "") {
+      return;
+    }
+
+    handleQuestion(userInput);
+    setUserInput("");
+  }
+
+  // restart chat function
+  function restartChat() {
+    setMessages([
+      {
+        sender: "bot",
+        text: "Welcome back! What would you like to know about Marco Pierre White?",
+        time: new Date()
+      }
+    ]);
+  }
+
+  //main page
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
+    <div className="app">
+
+      <header className="header">
+        <h1>Marco Pierre White</h1>
+        <p>An interactive experience</p>
+      </header>
+
+      {page === "home" ? (
+
+        <main className="welcome">
+          <h2>Welcome to the Marco Pierre White Experience</h2>
+
           <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+            Explore the life, career, and recipes of the legendary chef.
           </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
 
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
+          <div className="decorative-divider">
+          <svg
+            className="chef-hat"
+            viewBox="0 0 24 24"
+            width="38"
+            height="38"
+            fill="none"
+            stroke="#737B4C"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <path d="M6 13.87A4 4 0 0 1 6.34 6.5a6 6 0 0 1 11.32 0A4 4 0 0 1 18 13.87V21H6Z" />
+            <path d="M6 17h12" />
           </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+          </div>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+          <p>What would you like to explore?</p>
+
+          <div className="options">
+
+            <button onClick={() => openChat("Marco's life and career")}>
+              Get to know Marco
+            </button>
+
+            <button onClick={() => openChat("Marco's Recipes")}>
+              Explore Marco's Recipes
+            </button>
+
+          </div>
+        </main>
+
+      ) : (
+
+        <main className="chat-page">
+
+          <div className="chat-navigation">
+            <button onClick={() => setPage("home")}>
+              Back to Home
+            </button>
+
+            <button onClick={restartChat}>
+              Restart Conversation
+            </button>
+          </div>
+
+          <h1 />
+          <h2>{selectedTopic}</h2>
+
+          <div className="chat-window">
+            {messages.map((message, index) => (
+              <div key={index} className={`message ${message.sender}`}>
+                {message.text}
+                <span className="message-time">
+                  {message.time.toLocaleTimeString([], {
+                    hour: "2-digit",
+                    minute: "2-digit"
+                  })}
+                </span>
+              </div>
+            ))}
+            {isThinking && (
+              <div className="message bot typing-indicator">
+                <span> </span>
+                <span> </span>
+                <span> </span>
+              </div>
+            )}
+          </div>
+
+          <div className="options">
+            {questions.map((question) => (
+              <button
+                key={question}
+                onClick={() => handleQuestion(question)}
+              >
+                {question}
+              </button>
+            ))}
+          </div>
+
+          <form onSubmit={sendMessage}>
+            <input
+              type="text"
+              value={userInput}
+              onChange={(event) => setUserInput(event.target.value)}
+              placeholder="Ask Marco a question here..."
+            />
+
+            <button type="submit">Send</button>
+          </form>
+
+        </main>
+
+      )}
+
+    </div>
+  );
 }
 
-export default App
+export default App;

@@ -11,21 +11,21 @@ function App() {
 
   // question pool
   const questions = [
-    "Tell me about Marco's early life",
-    "What are some of Marco's major achievements?",
+    "Tell me about Anthony's early life",
+    "What are some of Anthony's major achievements?",
     "Show me a recipe",
   ];
 
   // responses for the questions
   const responses = {
-    "Tell me about Marco's early life":
-      "Marco Pierre White was born in Leeds, England, in 1961. He developed an interest in cooking at a young age.",
+    "Tell me about Anthony's early life":
+      "Anthony Bourdain was born on June 25th, 1956 in Manhattan. He developed an interest in cooking at a young age from a hilday in France.",
 
-    "What are some of Marco's major achievements?":
-      "Marco became the youngest chef to achieve three Michelin stars at the age of 33.",
+    "What was Anthony best known for?":
+      "Anthony became renowned for his transparent view of the culinary world, and his disdain for the commercialisation of cookingS.",
 
     "Show me a recipe":
-      "Let's explore a recipe inspired by Marco Pierre White. What would you like to cook?"
+      "Let's explore a recipe inspired by Anthony Bourdain's travels. What would you like to cook?"
   };
 
   // chatbot functions

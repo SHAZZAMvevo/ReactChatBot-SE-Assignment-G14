@@ -226,10 +226,6 @@ function App() {
           </div>
 
           <form onSubmit={sendMessage}>
-            <label htmlFor="chat-input">
-              Ask Anthony a question
-            </label>
-
 
             <input
               id="chat-input"

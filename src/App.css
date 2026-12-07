@@ -18,6 +18,8 @@ body {
   font-family: Arial, sans-serif;
   background-color: #D1CCBD;
   color: #566361;
+  overflow-y: hidden;
+  overflow-x: hidden;
 }
 
 .app {
@@ -27,6 +29,7 @@ body {
   padding: 25px;
   background: #D1CCBD; /*border colour is page background color, change to make a border visable*/
   border-radius: 12px;
+  overflow:hidden;
 }
 
 .header {

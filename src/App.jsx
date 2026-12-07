@@ -1,5 +1,5 @@
 
-import { useState } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import './App.css'
 
 function App() {
@@ -8,6 +8,15 @@ function App() {
   const [userInput, setUserInput] = useState("");
   const [selectedTopic, setSelectedTopic] = useState("");
   const [isThinking, setIsThinking] = useState(false);
+  const chatWindowRef = useRef(null);
+  const bottomRef = useRef(null);
+
+  useEffect(() => {
+    bottomRef.current?.scrollIntoView({
+      behaviour: "smooth",
+      block: "end"
+    });
+  } , [messages, isThinking]);
 
   // question pool
   const questions = [
@@ -21,7 +30,7 @@ function App() {
     "Tell me about Anthony's early life":
       "Anthony Bourdain was born on June 25th, 1956 in Manhattan. He developed an interest in cooking at a young age from a holiday in France.",
 
-    "What was Anthony best known for?":
+    "What are some of Anthony's major achievements?":
       "Anthony became renowned for his transparent view of the culinary world, and his disdain for the commercialisation of cookings.",
 
     "Show me a recipe":
@@ -108,12 +117,14 @@ function App() {
           <h2>Welcome to the Anthony Bourdain Experience</h2>
 
           <p>
-            Explore the life, career, and recipes of the legendary chef and Writer.
+            Explore the life, career, and recipes of the legendary Chef and Writer.
           </p>
 
           <div className="decorative-divider">
           <svg
             className="chef-hat"
+            aria-hidden="true"
+            focusable="false"
             viewBox="0 0 24 24"
             width="38"
             height="38"
@@ -157,29 +168,51 @@ function App() {
             </button>
           </div>
 
-          <h1 />
           <h2>{selectedTopic}</h2>
 
-          <div className="chat-window">
+          <div 
+            className="chat-window"
+            ref={chatWindowRef}
+            role="log"
+            aria-label="conversation with Anthony Bourdain"
+            aria-relevant="additions"
+          >
+              
             {messages.map((message, index) => (
-              <div key={index} className={`message ${message.sender}`}>
-                {message.text}
-                <span className="message-time">
+              <article key={index} className={`message ${message.sender}`}>
+                <strong>
+                  {message.sender === "bot" ? "Anthony Bourdain" : "You"}
+                </strong>
+
+                <p>{message.text}</p>
+
+                <time dateTime={message.time.toISOString()}>
                   {message.time.toLocaleTimeString([], {
                     hour: "2-digit",
                     minute: "2-digit"
-                  })}
-                </span>
-              </div>
+              })}
+                </time>
+              </article>
             ))}
             {isThinking && (
-              <div className="message bot typing-indicator">
-                <span> </span>
-                <span> </span>
-                <span> </span>
+              <div
+                className="message bot typing-indicator"
+                role="status"
+                aria-label="Anthony is thinking"
+              >
+                <span aria-hidden="true"> </span>
+                <span aria-hidden="true"> </span>
+                <span aria-hidden="true"> </span>
+                <span className="visually-hidden">
+                  Anthony is thinking...
+                </span>
               </div>
             )}
+
+            <div ref={bottomRef}></div>
+            
           </div>
+        
 
           <div className="options">
             {questions.map((question) => (
@@ -193,7 +226,13 @@ function App() {
           </div>
 
           <form onSubmit={sendMessage}>
+            <label htmlFor="chat-input">
+              Ask Anthony a question
+            </label>
+
+
             <input
+              id="chat-input"
               type="text"
               value={userInput}
               onChange={(event) => setUserInput(event.target.value)}

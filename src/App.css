@@ -386,3 +386,23 @@ button:hover {
     transform: translateY(-5px);
   }
 }
+
+/*hides text visually without hiding from screen readers*/
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/*focus outline for accessibility*/
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #737B4C;
+  outline-offset: 3px;
+}

@@ -1,6 +1,6 @@
 FrontEnd:
     - Routes for pages (Home, Recipes, ?Travel?, About)
-    - Autoscroll on chat when new messages appear
+    - Time limit between sending messages, forcing wait till response + 5 seconds
     - Accessibility:
         > Large Text
         > Alternative Colours

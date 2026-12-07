@@ -55,8 +55,8 @@ body {
 /*timestamps*/
 .message-time {
   display: block;
-  font-size: 7px;
-  margin-top: 4px;
+  font-size: 11px;
+  margin-top: 6px;
   opacity: 0.7;
   text-align: right;
 }

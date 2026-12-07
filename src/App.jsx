@@ -186,7 +186,7 @@ function App() {
 
                 <p>{message.text}</p>
 
-                <time dateTime={message.time.toISOString()}>
+                <time className="message-time" dateTime={message.time.toISOString()}>
                   {message.time.toLocaleTimeString([], {
                     hour: "2-digit",
                     minute: "2-digit"

@@ -20,9 +20,9 @@ function App() {
 
   // question pool
   const questions = [
+    "What are some of his achievements?",
     "Tell me about Anthony's early life",
-    "What are some of Anthony's major achievements?",
-    "Show me a recipe",
+    "Let's explore some of his recipes!",
   ];
 
   // responses for the questions

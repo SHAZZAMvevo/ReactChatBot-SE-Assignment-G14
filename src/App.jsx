@@ -3,17 +3,19 @@ import { useState, useEffect, useRef } from 'react'
 import './App.css'
 
 function App() {
-  const [page, setPage] = useState("home");
-  const [messages, setMessages] = useState([]);
-  const [userInput, setUserInput] = useState("");
-  const [selectedTopic, setSelectedTopic] = useState("");
-  const [isThinking, setIsThinking] = useState(false);
-  const chatWindowRef = useRef(null);
-  const bottomRef = useRef(null);
+  const [page, setPage] = useState("home"); // state to track the current page (home or chat)
+  const [messages, setMessages] = useState([]); // state to track the messages in the chat
+  const [userInput, setUserInput] = useState(""); // state to track the user's input
+  const [selectedTopic, setSelectedTopic] = useState(""); // state to track the selected topic
+  const [isThinking, setIsThinking] = useState(false); // state to track if the chatbot is thinking
+  const chatWindowRef = useRef(null); // ref to the chat window for scrolling
+  const bottomRef = useRef(null); // ref to scroll to the bottom of the chat window
+  const [isSending, setIsSending] = useState(false); // state to track if a message is being sent
+  const sendingLock = useRef(false); // lock to prevent multiple messages being sent at once
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({
-      behaviour: "smooth",
+      behavior: "smooth",
       block: "end"
     });
   } , [messages, isThinking]);
@@ -53,30 +55,40 @@ function App() {
 
   // handle question function
   function handleQuestion(question) {
+
+    if (sendingLock.current) return; // prevent sending multiple messages at once
+
+    sendingLock.current = true;
+    setIsSending(true);
+
     setMessages((previous) => [
       ...previous,
-      { 
-        sender: "user", 
-        text: question, 
+      {
+        sender: "user",
+        text: question,
         time: new Date()
        },
     ]);
 
     setIsThinking(true);
+
     setTimeout(() => {
       setMessages((previous) => [
         ...previous,
         {
           sender: "bot",
-          text: responses[question] ||
-            "I can help you explore Anthony's life, career and recipes.",
+          text: responses[question] || "I can help you explore Anthony's life, career and recipes.",
           time: new Date()
         }
       ]);
 
       setIsThinking(false);
-    }, 1500);
-   
+
+      setTimeout(() => {
+        sendingLock.current = false;
+        setIsSending(false);
+      }, 2000); // unlock after 2 seconds to allow for the bot's response
+    } , 1500); 
   }
 
   // send message function
@@ -235,7 +247,7 @@ function App() {
               placeholder="Ask Anthony a question here..."
             />
 
-            <button type="submit">Send</button>
+            <button type="submit" disabled={isSending}>Send</button>
           </form>
 
         </main>

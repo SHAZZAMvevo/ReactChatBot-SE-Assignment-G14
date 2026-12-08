@@ -22,13 +22,15 @@ body {
 }
 
 .app {
-  width: 900px;
-  max-width: calc(100% - 20px);
+  width: calc(100% - 20px);
+  max-width: 900px;
   margin: 40px auto;
-  padding: 25px;
+  padding: 40px;
   background: #D1CCBD; /*border colour is page background color, change to make a border visable*/
-  border-radius: 12px;
+  border-radius: 0;
   overflow:hidden;
+  min-height: 100vh;
+  align-self: center;
 }
 
 .header {

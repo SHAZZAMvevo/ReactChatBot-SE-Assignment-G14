@@ -247,7 +247,17 @@ function App() {
               value={userInput}
               onChange={(event) => setUserInput(event.target.value)}
               placeholder="Ask Anthony a question here..."
+              maxLength={300} // limit the input length to 300 characters
             />
+
+            <button
+            type="button"
+            className="clear-input"
+            onClick={() => setUserInput("")}
+            disabled={userInput === ""} // disable the button if input is empty
+            >
+              Clear
+            </button>
 
             <button 
               type="submit" 
@@ -256,6 +266,10 @@ function App() {
                 Send
               </button>
           </form>
+
+            <p className="character-count">
+              {userInput.length}/300 characters
+            </p>
 
         </main>
 

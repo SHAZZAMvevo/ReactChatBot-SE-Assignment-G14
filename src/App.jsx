@@ -95,12 +95,14 @@ function App() {
   function sendMessage(event) {
     event.preventDefault();
 
-    if (userInput.trim() === "") {
-      return;
+    const question = userInput.trim();
+
+    if (question === "" || isSending) {
+      return; // prevent sending empty messages or sending while already sending
     }
 
-    handleQuestion(userInput);
-    setUserInput("");
+    handleQuestion(question);
+    setUserInput(""); // clear the input field after sending
   }
 
   // restart chat function
@@ -247,7 +249,12 @@ function App() {
               placeholder="Ask Anthony a question here..."
             />
 
-            <button type="submit" disabled={isSending}>Send</button>
+            <button 
+              type="submit" 
+              disabled={isSending || userInput.trim() === ""} // disable the button if sending or input is empty
+              >
+                Send
+              </button>
           </form>
 
         </main>

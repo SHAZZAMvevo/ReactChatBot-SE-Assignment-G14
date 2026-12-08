@@ -412,3 +412,10 @@ input:focus-visible {
   outline: 3px solid #737B4C;
   outline-offset: 3px;
 }
+
+/*disabled button styling*/
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}

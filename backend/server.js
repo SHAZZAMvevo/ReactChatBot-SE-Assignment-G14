@@ -33,7 +33,7 @@ const scriptedOutput = {
 /* ========================================
    chatbot message endpoint
 ======================================== */
-
+/* ============== rebuild in progress ====
 app.post("/api/chatbot", (req, res) => {
     const { message } = req.body;
     if (!message) {
@@ -41,10 +41,10 @@ app.post("/api/chatbot", (req, res) => {
             error: "Message is required"
         });
     }
-    const questionTrimmed = message.toLowerCase().trim();
-    if (scriptedOutput[questionTrimmed]) {
+    const question = message.toLowerCase();
+    if (scriptedOutput[question]) {
         return res.json({
-            message: scriptedOutput[questionTrimmed]
+            message: scriptedOutput[question]
         });
     }
     else {
@@ -54,7 +54,8 @@ app.post("/api/chatbot", (req, res) => {
     };
         
 });
-/* -------------- CONSTRUCTION ZONE - Building new response & question handling ---------------------------
+==================================*/ 
+
 app.post("/api/chatbot", (req, res) => {
     const { message } = req.body;
     if (!message) {
@@ -84,7 +85,7 @@ app.post("/api/chatbot", (req, res) => {
 
     res.json({ reply });
 });
------------------------------------------------------------------------- */
+
 /* ========================================
    start server
 ======================================== */

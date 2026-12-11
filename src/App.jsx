@@ -115,20 +115,20 @@ useEffect(() => {
   ======================================== */
 
   const questions = [
-    "What are some of his achievements?",
-    "Tell me about Anthony's early life",
-    "Let's explore some of his recipes!",
+    "What are some of your achievements?",
+    "Tell me about your early life",
+    "Let's explore some of your recipes!",
   ];
 
   const responses = {
-    "Tell me about Anthony's early life":
-      "Anthony Bourdain was born on June 25th, 1956 in Manhattan. He developed an interest in cooking at a young age from a holiday in France.",
+    "Tell me about your early life":
+      "I was born on June 25th, 1956 in Manhattan. I developed an interest in cooking at a young age from a holiday in France.",
 
-    "What are some of Anthony's major achievements?":
-      "Anthony became renowned for his transparent view of the culinary world, and his disdain for the commercialisation of cookings.",
+    "What are some of your major achievements?":
+      "I became renowned for my transparent view of the culinary world, and my disdain for the commercialisation of cookings.",
 
     "Show me a recipe":
-      "Let's explore a recipe inspired by Anthony Bourdain's travels. What would you like to cook?"
+      "Let's explore a recipe inspired by my travels. What would you like to cook?"
   };
 
   /* ========================================
@@ -149,7 +149,8 @@ useEffect(() => {
     setPage("chat");
   }
 
-  function handleQuestion(question) {
+  
+async function handleQuestion(question) {
     if (sendingLock.current) return;
 
     sendingLock.current = true;
@@ -166,25 +167,52 @@ useEffect(() => {
 
     setIsThinking(true);
 
-    setTimeout(() => {
+    try {
+      const response = await fetch("http://localhost:5001/api/chatbot", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ message: question })
+      });
+
+      if (!response.ok) {
+        throw new Error("Failed to get a response from the backend.");
+      }
+
+      const data = await response.json();
+
       setMessages((previous) => [
         ...previous,
         {
           sender: "bot",
-          text: responses[question] || "I can help you explore Anthony's life, career and recipes.",
+          text: data.reply,
           time: new Date()
         }
       ]);
 
+    } catch (error) {
+      console.error("Chatbot error:", error);
+
+      setMessages((previous) => [
+        ...previous,
+        {
+          sender: "bot",
+          text: "Sorry, I couldn't connect to the chatbot. Please try again.",
+          time: new Date()
+        }
+      ]);
+
+    } finally {
       setIsThinking(false);
 
       setTimeout(() => {
         sendingLock.current = false;
         setIsSending(false);
       }, 1000);
+    }
+}
 
-    }, 1500);
-  }
 
   function sendMessage(event) {
     event.preventDefault();

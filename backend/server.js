@@ -18,7 +18,7 @@ app.use(cors());
 ======================================== */
 
 app.get("/", (req, res) => {
-    res.send("Anthony Bourdain Chatbot API is running!");
+    res.send("Anthony Bourdain Chatbot API is running");
     });
 
 /* ========================================
@@ -67,9 +67,19 @@ app.post("/api/chatbot", (req, res) => {
     let reply;
 
     if (question.includes("early life") || question.includes("childhood")) {
-        reply = "I was born on 25 June 1956 in New York City and grew up in Leonia, New Jersey. I developed an interest in food from an early age. A childhood trip to France helped spark my fascination with food and different cultures. I later attended the Culinary Institute of America and went on to build a career in professional kitchens.";
+    reply = "I was born in New York City in 1956 and grew up in Leonia, New Jersey. I developed a passion for food at a young age, which eventually led me to pursue a career in the culinary world.";
+
+    } else if (question.includes("career") || question.includes("chef")) {
+        reply = "I started my culinary career as a dishwasher and worked my way up to become a chef. I gained recognition for my work in the kitchen and later transitioned into television, hosting shows like 'A Cook's Tour' and 'No Reservations', where I explored global cuisines and cultures.";
+
+    } else if (question.includes("travel") || question.includes("country")) {
+        reply = "I spent a lot of time travelling and exploring different countries and cultures through their food. I hosted several travel and food shows, including A Cook's Tour, No Reservations and Parts Unknown, which allowed me to share my experiences with a global audience.";
+
+    } else if (question.includes("achievement") || question.includes("award")) {
+        reply = "I received several awards and accolades throughout my career, including multiple Emmy Awards for my television work. I was also a bestselling author, with books like 'Kitchen Confidential' and 'Medium Raw' that offered insights into the culinary world.";
+
     } else {
-        reply = "That's an interesting question. I'm still learning about my life, travels and career. Try asking me about my early life or childhood.";
+        reply = "I'm sorry, I don't have information on that topic. Please ask me about my early life, career, travels, or achievements.";
     }
 
     res.json({ reply });

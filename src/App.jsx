@@ -149,7 +149,7 @@ useEffect(() => {
     setPage("chat");
   }
 
-  
+
 async function handleQuestion(question) {
     if (sendingLock.current) return;
 
@@ -167,6 +167,7 @@ async function handleQuestion(question) {
 
     setIsThinking(true);
 
+    //backend API call to fetch the chatbot response
     try {
       const response = await fetch("http://localhost:5001/api/chatbot", {
         method: "POST",

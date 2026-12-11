@@ -6,7 +6,7 @@ import cors from "cors";
 ======================================== */
 
 const app = express();
-const port = 3000;
+const port = 5001;
 
 
 /* ========================================
@@ -24,8 +24,27 @@ app.get("/", (req, res) => {
     res.send("Anthony Bourdain Chatbot API is running!");
     });
 
+
 /* ========================================
-   server routes
+   chatbot message endpoint
+======================================== */
+
+app.post("/api/chatbot", (req, res) => {
+    const { message } = req.body;
+
+    if (!message) {
+        return res.status(400).json({ 
+            error: "Message is required"
+        });
+    }
+
+    res.json({
+        reply: `You asked Anthony: ${message}`
+    });
+});
+
+/* ========================================
+   start server
 ======================================== */
 
 app.listen(port, () => {

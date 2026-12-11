@@ -21,7 +21,7 @@ app.use(cors());
 ======================================== */
 
 app.get("/", (req, res) => {
-    res.send("Anthony Bourdain Chatbot API is running!");
+    res.send("Anthony Bourdain Chatbot API is running");
     });
 
 
@@ -42,9 +42,19 @@ app.post("/api/chatbot", (req, res) => {
     let reply;
 
     if (question.includes("early life") || question.includes("childhood")) {
-        reply = "I was born on 25 June 1956 in New York City and grew up in Leonia, New Jersey. I developed an interest in food from an early age. A childhood trip to France helped spark my fascination with food and different cultures. I later attended the Culinary Institute of America and went on to build a career in professional kitchens.";
+    reply = "I was born on 25 June 1956 in New York City and grew up in Leonia, New Jersey. My interest in food developed during a childhood trip to France, where I discovered how food could connect people and cultures.";
+
+    } else if (question.includes("career") || question.includes("chef")) {
+        reply = "I spent many years working in professional kitchens in New York. I eventually became executive chef at Brasserie Les Halles. Working in restaurants taught me a great deal about food, people and the realities of the culinary world.";
+
+    } else if (question.includes("travel") || question.includes("country")) {
+        reply = "I travelled extensively throughout my career, exploring different countries and cultures through their food. I believed that sharing a meal with people was one of the best ways to understand their lives and traditions.";
+
+    } else if (question.includes("achievement") || question.includes("award")) {
+        reply = "I'm best known for my television series, including A Cook's Tour, No Reservations and Parts Unknown. Through these programmes, I was able to explore food, travel and culture while sharing stories from around the world.";
+
     } else {
-        reply = "That's an interesting question. I'm still learning about my life, travels and career. Try asking me about my early life or childhood.";
+        reply = "That's an interesting question. I'd love to explore more about my life, career, travels and experiences. Try asking me about one of those topics.";
     }
 
     res.json({ reply });

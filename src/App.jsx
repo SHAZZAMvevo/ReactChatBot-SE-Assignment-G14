@@ -187,7 +187,7 @@ async function handleQuestion(question) {
         ...previous,
         {
           sender: "bot",
-          text: data.message,
+          text: data.reply,
           time: new Date()
         }
       ]);

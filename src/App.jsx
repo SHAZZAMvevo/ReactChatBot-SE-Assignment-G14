@@ -187,7 +187,7 @@ async function handleQuestion(question) {
         ...previous,
         {
           sender: "bot",
-          text: data.reply,
+          text: data.message,
           time: new Date()
         }
       ]);
@@ -228,6 +228,7 @@ async function handleQuestion(question) {
     setUserInput("");
   }
 
+  // Restarts chat interface
   function restartChat() {
     setMessages([
       {

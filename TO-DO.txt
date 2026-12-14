@@ -7,7 +7,3 @@ FrontEnd:
         = Documents Title
         = UseEffect(s)
         = Ensuring Focus (and Easy Keyboard Focus)
-BackEnd:
-    - Data Storage (json)
-    - Improve .includes() wordsearching
-

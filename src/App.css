@@ -249,7 +249,7 @@ input:focus-visible {
   box-shadow: none;
 }
 
-/* restart Conversation */
+/* restart conversation */
 
 .chat-navigation button:last-child {
   background: #945E46;
@@ -317,6 +317,7 @@ input:focus-visible {
   font-size: 14px;
 }
 
+/* bot messages are aligned to the left, user messages to the right */
 .bot {
   background: #B8B298;
   color: #566361;
@@ -740,6 +741,7 @@ input:focus-visible {
   font-weight: bold;
   letter-spacing: 2px;
   margin: 0;
+  text-align: center;
 }
 
 /* ========================================
@@ -870,7 +872,7 @@ input:focus-visible {
 
 
 /* ========================================
-   recipe book page
+   recipe book style page
 ======================================== */
 
 .recipe-book-page {
@@ -1226,6 +1228,10 @@ input:focus-visible {
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 
+/* ========================================
+   individual book pages
+======================================== */
+
 .book-page {
   position: relative;
   min-width: 0;
@@ -1255,7 +1261,7 @@ input:focus-visible {
 .book-page h3 {
   text-align: center;
   font-size: 28px;
-  color: #566361;
+  color: #3F4038;
   border-bottom: 1px solid #B8B298;
   padding-bottom: 15px;
 }
@@ -1317,6 +1323,7 @@ input:focus-visible {
 .book-page .recipe-card h4 {
   font-size: 16px;
   margin: 5px 0;
+  color:#3F4038;
 }
 
 .book-page .recipe-card p {
@@ -1354,6 +1361,7 @@ input:focus-visible {
 
 /* ========================================
    modern chatbot styling
+   overwrites exisitng chat page styles
 ======================================== */
 
 .chat-page {
@@ -1364,7 +1372,7 @@ input:focus-visible {
   box-shadow: 0 8px 28px rgba(86, 99, 97, 0.08);
 }
 
-/* Chat heading */
+/* chat heading */
 
 .chat-page h2 {
   color: #566361;
@@ -1376,7 +1384,7 @@ input:focus-visible {
   border-bottom: 1px solid #D1CCBD;
 }
 
-/* Chat conversation area */
+/* chat conversation area */
 
 .chat-window {
   background: #EAE6DA;
@@ -1389,7 +1397,7 @@ input:focus-visible {
   box-shadow: none;
 }
 
-/* Message bubbles */
+/* message bubbles */
 
 .message {
   max-width: 72%;
@@ -1411,7 +1419,7 @@ input:focus-visible {
   line-height: 1.7;
 }
 
-/* Anthony's messages */
+/* anthony's messages */
 
 .bot {
   background: #FFFFFF;
@@ -1419,7 +1427,7 @@ input:focus-visible {
   border-radius: 16px 16px 16px 4px;
 }
 
-/* User messages */
+/* user messages */
 
 .user {
   background: #737B4C;
@@ -1427,7 +1435,7 @@ input:focus-visible {
   border-radius: 16px 16px 4px 16px;
 }
 
-/* Message sender */
+/* message sender */
 
 .message-sender {
   gap: 9px;
@@ -1435,7 +1443,7 @@ input:focus-visible {
   font-weight: 700;
 }
 
-/* Anthony's avatar */
+/* anthony's avatar */
 
 .bot-icon {
   width: 28px;
@@ -1444,7 +1452,7 @@ input:focus-visible {
   border-radius: 50%;
 }
 
-/* Suggested questions */
+/* suggested questions */
 
 .chat-page .options {
   gap: 10px;
@@ -1469,7 +1477,7 @@ input:focus-visible {
 }
 
 
-/* Suggested questions heading */
+/* suggested questions heading */
 
 .suggested-heading {
   color: #737B4C;
@@ -1486,7 +1494,7 @@ input:focus-visible {
 }
 
 
-/* Message composer */
+/* message composer */
 
 .chat-page form {
   display: flex;
@@ -1733,26 +1741,26 @@ input:focus-visible {
   scroll-behavior: smooth;
 }
 
-/* Keep messages comfortably spaced */
+/* keep messages comfortably spaced */
 
 .chat-window .message {
   flex-shrink: 0;
   margin: 2px 0;
 }
 
-/* Give Anthony's replies a little more room */
+/* gives replies a little more room */
 
 .chat-window .bot {
   margin-right: auto;
 }
 
-/* Keep your messages on the right */
+/* keep user messages on the right */
 
 .chat-window .user {
   margin-left: auto;
 }
 
-/* Mobile sizing */
+/* mobile sizing */
 
 @media (max-width: 600px) {
   .chat-window {

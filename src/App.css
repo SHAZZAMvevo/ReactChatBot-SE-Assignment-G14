@@ -1228,6 +1228,10 @@ input:focus-visible {
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 
+/* ========================================
+   individual book pages
+======================================== */
+
 .book-page {
   position: relative;
   min-width: 0;
@@ -1257,7 +1261,7 @@ input:focus-visible {
 .book-page h3 {
   text-align: center;
   font-size: 28px;
-  color: #566361;
+  color: #3F4038;
   border-bottom: 1px solid #B8B298;
   padding-bottom: 15px;
 }
@@ -1319,6 +1323,7 @@ input:focus-visible {
 .book-page .recipe-card h4 {
   font-size: 16px;
   margin: 5px 0;
+  color:#3F4038;
 }
 
 .book-page .recipe-card p {

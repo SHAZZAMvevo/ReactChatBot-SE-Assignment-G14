@@ -2,7 +2,6 @@ export const recipes = [
     {
       title: "Beef Bourguignon",
       category: "French Cuisine",
-      page: 3,
       description: "A rich French beef stew, slow-cooked with red wine, vegetables and herbs.",
       image: "/images/beef-bourguignon.jpg",
       time: "3 hours",
@@ -30,7 +29,6 @@ export const recipes = [
     {
       title: "Vietnamese Pho",
       category: "Vietnamese Cuisine",
-      page: 4,
       description: "A fragrant noodle soup with aromatic broth, herbs and rice noodles.",
       image: "/images/pho.jpg",
       time: "2 hours",
@@ -58,7 +56,6 @@ export const recipes = [
     {
       title: "Spaghetti Aglio e Olio",
       category: "Italian Cuisine",
-      page: 5,
       description: "A simple Italian pasta dish with garlic, olive oil and chilli.",
       image: "/images/aglio-olio.jpg",
       time: "20 minutes",

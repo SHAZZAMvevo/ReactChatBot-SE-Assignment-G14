@@ -1,6 +1,5 @@
 FrontEnd:
     - Routes for pages (Home, Recipes, ?Travel?, About)
-    - Time limit between sending messages, forcing wait till response + 5 seconds
     - Accessibility:
         > Large Text
         > Alternative Colours
@@ -18,22 +17,10 @@ FrontEnd:
             = Documents Title
             = UseEffect(s)
             = Ensuring Focus (and Easy Keyboard Focus)
-            
-
-    - 
-    - 
 
 BackEnd:
     - Data Storage (json)
-    - 
-    - 
-    - 
-    - 
 
 Report:
     - Update report to reflect design changes
-    - Anthony Bourdain?
-    - 
-    - 
-    - 
 

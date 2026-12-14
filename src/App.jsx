@@ -31,30 +31,29 @@ function App() {
           navigation bar
       ======================================== */}
 
-      <nav style={{ marginBottom: '20px' }}>
+      <nav className="nav-bar">
 
-        {/* link to the homepage */}
-        <NavLink to="/" style={navLinkStyles}>
-          Homepage
-        </NavLink> |{" "}
+        <NavLink to="/" className={({ isActive }) =>
+          isActive ? "nav-link active" : "nav-link"
+        }>
+          Home
+        </NavLink>
 
-        {/* link to the chatbot page */}
-        <NavLink to="/chatbot" style={navLinkStyles}>
+        <NavLink to="/chatbot" className={({ isActive }) =>
+          isActive ? "nav-link active" : "nav-link"
+        }>
           Chatbot
-        </NavLink> |{" "}
+        </NavLink>
 
-        {/* link to the cookbook cover */}
-        <NavLink to="/cookbook" style={navLinkStyles}>
+        <NavLink to="/cookbook" className={({ isActive }) =>
+          isActive ? "nav-link active" : "nav-link"
+        }>
           Cookbook
-        </NavLink> |{" "}
+        </NavLink>
 
-        {/* link to the cookbook contents and recipe selection */}
-        <NavLink to="/cookbookspread" style={navLinkStyles}>
-          Cookbook Spread
-        </NavLink> |{" "}
-
-        {/* opens the cookbook spread where users can select recipes */}
-        <NavLink to="/cookbookspread" style={navLinkStyles}>
+        <NavLink to="/cookbookspread" className={({ isActive }) =>
+          isActive ? "nav-link active" : "nav-link"
+        }>
           Recipes
         </NavLink>
 

@@ -1,5 +1,4 @@
 FrontEnd:
-- scroll through recipes
 - Accessibility:
     > Alternative Colours
     > Keyboard based functionality

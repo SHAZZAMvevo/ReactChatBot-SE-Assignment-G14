@@ -2,7 +2,7 @@
         individual recipe page
 ======================================== */
 import { useState, useEffect, useRef } from 'react'
-//import './App.css'
+import '../App.css'
 
 function recipes() {
     

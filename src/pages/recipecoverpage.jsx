@@ -3,7 +3,7 @@
 ======================================== */
 
 import { useState, useEffect, useRef } from 'react'
-//import './App.css'
+import '../App.css'
 
   function recipeCoverPage() {
     const [page, setPage] = useState("home");

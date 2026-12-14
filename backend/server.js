@@ -53,6 +53,9 @@ app.post("/api/chatbot", (req, res) => {
         });
     }
 
+    // IN BUILD - chatbot API calls json database
+    
+
     // Checks scripted replies for matching responses
     if (scriptedOutput[questionTrimmed]) {
         return res.json({

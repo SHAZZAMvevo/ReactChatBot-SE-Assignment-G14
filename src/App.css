@@ -1431,14 +1431,6 @@ input:focus-visible {
   padding-bottom: 15px;
 }
 
-.recipe-contents-decoration {
-  text-align: center;
-  color: #945E46;
-  font-size: 11px;
-  letter-spacing: 2px;
-  margin-top: 70px;
-}
-
 .recipe-page-number {
   position: absolute;
   bottom: 20px;

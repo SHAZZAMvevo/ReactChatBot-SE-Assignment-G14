@@ -31,7 +31,7 @@ const scriptedOutput = {
     "let's explore some of your recipes!": "Let's explore a recipe inspired by my travels. What would you like to cook?"
 };
 
-const workTokenReplies = {
+const wordIndex = {
     "early life": "I was born in New York City in 1956 and grew up in Leonia, New Jersey. I developed a passion for food at a young age, which eventually led me to pursue a career in the culinary world.",
     "career": "I started my culinary career as a dishwasher and worked my way up to become a chef. I gained recognition for my work in the kitchen and later transitioned into television, hosting shows like 'A Cook's Tour' and 'No Reservations', where I explored global cuisines and cultures.",
     "travel": "I spent a lot of time travelling and exploring different countries and cultures through their food. I hosted several travel and food shows, including A Cook's Tour, No Reservations and Parts Unknown, which allowed me to share my experiences with a global audience.", 
@@ -51,7 +51,7 @@ app.post("/api/chatbot", (req, res) => {
         return res.status(400).json({
             error: "Message is required"
         });
-    };
+    }
 
     // Checks scripted replies for matching responses
     if (scriptedOutput[questionTrimmed]) {
@@ -59,6 +59,16 @@ app.post("/api/chatbot", (req, res) => {
             reply: scriptedOutput[questionTrimmed]
         });
     }
+
+    // IN BUILD - Improved word searching routine
+    // for (let item = 0; item < 4; item++) {
+    //     if (questionTrimmed.includes(wordIndex[item])) {
+    //         return res.json({
+    //             reply: wordIndex[item]
+    //         });
+    //         break
+    //     }
+    // }
 
     // Word searching question for engaging topics
     if (questionTrimmed.includes("early life") || questionTrimmed.includes("childhood")) {

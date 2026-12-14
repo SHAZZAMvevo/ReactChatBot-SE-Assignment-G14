@@ -896,6 +896,7 @@ input:focus-visible {
   border-radius: 10px;
   background: #9a9e84;
   box-shadow: 0 15px 15px rgba(0, 0, 0, 0.12);
+  text-align: center;
 }
 
 .recipe-book-title h1{
@@ -904,6 +905,7 @@ input:focus-visible {
   font-weight: 600;
   letter-spacing: 1px;
   padding-top: 25px;
+  text-align: center;
 }
 
 .recipe-book-title h2{
@@ -911,6 +913,7 @@ input:focus-visible {
   color: #EAE6DA;
   font-size: 15px;
   letter-spacing: 1.5px;
+  text-align: center;
 }
 
 .recipe-book-title h4 {

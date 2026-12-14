@@ -60,8 +60,7 @@ import '../App.css';
                   <button
                     className="recipe-card"
                     key={recipe.title}
-                    onClick={() => navigate('/recipes',{ state: {selectedRecipe: index}
-                    })}
+                    onClick={() => navigate(`/recipes/${index}`)}
                   >
                     <img
                       src={recipe.image}

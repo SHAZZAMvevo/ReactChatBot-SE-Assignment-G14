@@ -2,19 +2,27 @@
         individual recipe page
 ======================================== */
 
-import { useState } from 'react';
-import { useNavigate, useLocation } from 'react-router-dom';
+import { useNavigate,useParams } from 'react-router-dom';
 import { recipes } from '../recipesData';
 import '../App.css';
 
 function Recipes() {
     
-    const navigate = useNavigate();
-    const location = useLocation();
-    const [selectedRecipe, setSelectedRecipe] = useState(
-        location.state?.selectedRecipe ?? 0
-    );
+const navigate = useNavigate();
+const { recipeId } = useParams();
+const selectedRecipe = Number(recipeId);
+const recipe = recipes[selectedRecipe];
 
+if (!recipe) {
+    return (
+        <main className="recipe-book-page">
+            <h2>Recipe not found</h2>
+            <button onClick={() => navigate('/cookbookspread')}>
+                Back to Contents
+            </button>
+        </main>
+    );
+}
     return (
         <main className="recipe-book-page">
 
@@ -75,27 +83,27 @@ function Recipes() {
 
           </div>
 
-          <div className="recipe-navigation">
+        <div className="recipe-navigation">
 
             <button
-              onClick={() => setSelectedRecipe(selectedRecipe - 1)}
-              disabled={selectedRecipe === 0}
+                onClick={() => navigate(`/recipes/${selectedRecipe - 1}`)}
+                disabled={selectedRecipe === 0}
             >
-              ← Previous Recipe
+                ← Previous Recipe
             </button>
 
             <span>
-              Page {selectedRecipe + 1} of {recipes.length}
+                Page {recipe.page}
             </span>
 
             <button
-              onClick={() => setSelectedRecipe(selectedRecipe + 1)}
-              disabled={selectedRecipe === recipes.length - 1}
+                onClick={() => navigate(`/recipes/${selectedRecipe + 1}`)}
+                disabled={selectedRecipe === recipes.length - 1}
             >
-              Next Recipe →
+                Next Recipe →
             </button>
 
-          </div>
+        </div>
 
         </main>
 

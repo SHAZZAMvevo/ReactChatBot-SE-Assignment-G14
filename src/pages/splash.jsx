@@ -78,7 +78,7 @@ import '../App.css'
 
                 <button
                     className="feature-card"
-                    onClick={() => navigate('/recipe-cover')}
+                    onClick={() => navigate('/cookbook')}
                 >
                     <img
                     src="/images/recipes.jpg"

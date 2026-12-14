@@ -189,10 +189,6 @@ function Chatbot() {
               <h2>Anthony Bourdain</h2>
             </div>
 
-            <span className="chat-topic-label">
-              {selectedTopic}
-            </span>
-
           </div>
 
           <div

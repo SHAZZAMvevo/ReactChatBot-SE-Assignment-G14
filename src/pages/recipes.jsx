@@ -1,24 +1,30 @@
 /* ========================================
         individual recipe page
 ======================================== */
-import { useState, useEffect, useRef } from 'react'
-import '../App.css'
 
-function recipes() {
+import { useState } from 'react';
+import { useNavigate, useLocation } from 'react-router-dom';
+import { recipes } from '../recipesData';
+import '../App.css';
+
+function Recipes() {
     
-    const [page, setPage] = useState("home");
-    const [selectedRecipe, setSelectedRecipe] = useState(0);
-    const chatWindowRef = useRef(null);
-    const bottomRef = useRef(null);
+    const navigate = useNavigate();
+    const location = useLocation();
+    const [selectedRecipe, setSelectedRecipe] = useState(
+        location.state?.selectedRecipe ?? 0
+    );
+
+    return (
         <main className="recipe-book-page">
 
           <div className="recipe-navigation-top">
 
-            <button onClick={() => setPage("home")}>
+            <button onClick={() => navigate("/")}>
               ← Back to Home
             </button>
 
-            <button onClick={() => setPage("recipes")}>
+            <button onClick={() => navigate("/cookbookspread")}>
               ← Back to Contents
             </button>
 
@@ -93,6 +99,7 @@ function recipes() {
 
         </main>
 
+        );
     }
 
-export default recipes;
+export default Recipes;

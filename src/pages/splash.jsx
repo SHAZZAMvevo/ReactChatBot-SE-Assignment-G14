@@ -24,7 +24,7 @@ import '../App.css'
                 />
 
                 <div className="hero-overlay">
-                    <p>Your life is not a temple it's an amusement park. Enjoy the ride - Anthony Bourdain</p>
+                    <p>Your body is not a temple it's an amusement park. Enjoy the ride - Anthony Bourdain</p>
                 </div>
                 </div>
 

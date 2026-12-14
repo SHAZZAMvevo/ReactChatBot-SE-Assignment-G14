@@ -2,31 +2,23 @@
         recipe cookbook spread page
 ======================================== */
 
-import { useState, useEffect, useRef } from 'react'
-import '../App.css'
+import { useNavigate} from 'react-router-dom';
+import { recipes } from '../recipesData';
+import '../App.css';
 
-  function cookBookSpread() {
-    const [page, setPage] = useState("home");
-    const [selectedRecipe, setSelectedRecipe] = useState(0);
-    const [messages, setMessages] = useState([]);
-    const [userInput, setUserInput] = useState("");
-    const [selectedTopic, setSelectedTopic] = useState("");
-    const [isThinking, setIsThinking] = useState(false);
-    const chatWindowRef = useRef(null);
-    const bottomRef = useRef(null);
-    const [isSending, setIsSending] = useState(false);
-    const sendingLock = useRef(false);
+  function CookbookSpread() {
+    const navigate = useNavigate();
 
     return (
        <main className="recipe-book-page">
 
           <div className="recipe-navigation-top">
 
-            <button onClick={() => setPage("home")}>
+            <button onClick={() => navigate("/")}>
               ← Back to Home
             </button>
 
-            <button onClick={() => setPage("recipe-cover")}>
+            <button onClick={() => navigate("/cookbook")}>
               ← Back to Cover
             </button>
 
@@ -68,10 +60,8 @@ import '../App.css'
                   <button
                     className="recipe-card"
                     key={recipe.title}
-                    onClick={() => {
-                      setSelectedRecipe(index);
-                      setPage("recipe");
-                    }}
+                    onClick={() => navigate('/recipes',{ state: {selectedRecipe: index}
+                    })}
                   >
                     <img
                       src={recipe.image}
@@ -102,4 +92,4 @@ import '../App.css'
         </main>
     )}
 
-export default cookBookSpread;
+export default CookbookSpread;

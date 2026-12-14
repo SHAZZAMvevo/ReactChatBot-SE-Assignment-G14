@@ -2,20 +2,11 @@
         recipe cover page
 ======================================== */
 
-import { useState, useEffect, useRef } from 'react'
+import { useNavigate } from 'react-router-dom'
 import '../App.css'
 
-  function recipeCoverPage() {
-    const [page, setPage] = useState("home");
-    const [selectedRecipe, setSelectedRecipe] = useState(0);
-    const [messages, setMessages] = useState([]);
-    const [userInput, setUserInput] = useState("");
-    const [selectedTopic, setSelectedTopic] = useState("");
-    const [isThinking, setIsThinking] = useState(false);
-    const chatWindowRef = useRef(null);
-    const bottomRef = useRef(null);
-    const [isSending, setIsSending] = useState(false);
-    const sendingLock = useRef(false);
+  function RecipeCoverPage() {
+    const navigate = useNavigate();
 
     return (
         <main className="recipe-cover">
@@ -34,7 +25,7 @@ import '../App.css'
 
             <button
               className="open-book-button"
-              onClick={() => setPage("recipes")}
+              onClick={() => navigate("/recipes")}
             >
               Open Book →
             </button>
@@ -42,6 +33,7 @@ import '../App.css'
           </div>
 
         </main>
-    )}
+    );
+}
 
-export default recipeCoverPage;
+export default RecipeCoverPage;

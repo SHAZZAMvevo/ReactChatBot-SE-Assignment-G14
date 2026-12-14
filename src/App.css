@@ -1393,6 +1393,128 @@ input:focus-visible {
   }
 }
 
+/* ========================================
+   Recipe Cards menu
+======================================== */
+
+.recipe-page {
+  position: relative;
+  min-width: 0;
+  background: #F5F1E7;
+  padding: 35px 25px 60px;
+  min-height: 520px;
+  box-shadow: inset 0 0 20px rgba(100, 80, 50, 0.08);
+}
+
+.recipe-page:first-child {
+  border-right: 1px solid #C5BDAA;
+  background: linear-gradient(to right, #EAE6DA, #F5F1E7);
+}
+
+.recipe-page:last-child {
+  background: linear-gradient(to left, #EAE6DA, #F5F1E7);
+}
+
+.recipe-page-label {
+  color: #737B4C;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.recipe-page h3 {
+  text-align: center;
+  font-size: 28px;
+  color: #3F4038;
+  border-bottom: 1px solid #B8B298;
+  padding-bottom: 15px;
+}
+
+.recipe-page-number {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #945E46;
+  font-size: 13px;
+}
+
+.recipe-page .recipe-page-list {
+  display:list-item;
+  gap: 15px;
+  flex-direction: column;
+  background: #D1CCBD;
+  scrollbar-width: thin;
+  scrollbar-color: #737B4C;
+  overflow-y:auto;
+  overflow-x: hidden;
+  border: 10px solid rgba(86, 99, 97, 0.15);
+  border-radius: 10px;
+  max-height: 600px;
+}
+
+.recipe-page .recipe-page-card {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  box-shadow: none;
+  border: none;
+  border-bottom: 1px solid #D1CCBD;
+  border-radius: 0;
+  background: transparent;
+}
+
+.recipe-page .recipe-card:hover {
+  transform: translateY(-2px);
+  box-shadow: none;
+}
+
+.recipe-page .recipe-card img {
+  height: 110px;
+}
+
+.recipe-page .recipe-card div {
+  padding: 5px 10px;
+}
+
+.recipe-page .recipe-card h4 {
+  font-size: 16px;
+  margin: 5px 0;
+  color:#3F4038;
+}
+
+.recipe-page .recipe-card p {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.recipe-page .recipe-card-footer {
+  margin-top: 5px;
+  padding-top: 5px;
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  .recipe-spread {
+    grid-template-columns: 1fr;
+    padding: 8px;
+  }
+
+  .recipe-page {
+    min-height: auto;
+    padding: 25px 18px 55px;
+  }
+
+  .recipe-page:first-child {
+    border-right: none;
+    border-bottom: 1px solid #C5BDAA;
+  }
+
+  .recipe-contents-decoration {
+    margin: 35px 0;
+  }
+}
 
 /* ========================================
    modern chatbot styling

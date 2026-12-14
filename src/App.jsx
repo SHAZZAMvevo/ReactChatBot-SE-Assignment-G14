@@ -51,12 +51,6 @@ function App() {
           Cookbook
         </NavLink>
 
-        <NavLink to="/cookbookspread" className={({ isActive }) =>
-          isActive ? "nav-link active" : "nav-link"
-        }>
-          Recipes
-        </NavLink>
-
       </nav>
 
 

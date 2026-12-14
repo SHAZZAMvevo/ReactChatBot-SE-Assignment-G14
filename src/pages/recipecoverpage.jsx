@@ -25,7 +25,7 @@ import '../App.css'
 
             <button
               className="open-book-button"
-              onClick={() => navigate("/recipes")}
+              onClick={() => navigate("/cookbookspread")}
             >
               Open Book →
             </button>

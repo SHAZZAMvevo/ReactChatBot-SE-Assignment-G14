@@ -885,33 +885,6 @@ input:focus-visible {
   color: #3F4038;
 }
 
-.recipe-book-title {
-  height: 130px;
-  margin: 10px auto;
-  border-radius: 10px;
-  background: #9a9e84;
-  box-shadow: 0 15px 15px rgba(0, 0, 0, 0.12);
-}
-
-.recipe-book-title h1{
-  color: white;
-  font-size: 38px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  padding-top: 25px;
-}
-
-.recipe-book-title h2{
-  margin: 0;
-  color: #EAE6DA;
-  font-size: 15px;
-  letter-spacing: 1.5px;
-}
-
-.recipe-book-title h4 {
-  font-size: 20px;
-}
-
 .recipe-book-heading {
   text-align: center;
   padding: 45px 20px;

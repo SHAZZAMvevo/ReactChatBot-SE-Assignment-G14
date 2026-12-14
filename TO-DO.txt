@@ -20,6 +20,10 @@ FrontEnd:
 
 BackEnd:
     - Data Storage (json)
+    - Improve .includes() wordsearching
+    - 
+    - 
+    - 
 
 Report:
     - Update report to reflect design changes

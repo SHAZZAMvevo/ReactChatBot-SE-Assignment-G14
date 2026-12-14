@@ -29,7 +29,14 @@ const scriptedOutput = {
     "tell me about your early life": "I was born on June 25th, 1956 in Manhattan. I developed an interest in cooking at a young age from a holiday in France.",
     "what are some of your achievements?": "I became renowned for my transparent view of the culinary world, and my disdain for the commercialisation of cookings.",
     "let's explore some of your recipes!": "Let's explore a recipe inspired by my travels. What would you like to cook?"
-  };
+};
+
+const workTokenReplies = {
+    "early life": "I was born in New York City in 1956 and grew up in Leonia, New Jersey. I developed a passion for food at a young age, which eventually led me to pursue a career in the culinary world.",
+    "career": "I started my culinary career as a dishwasher and worked my way up to become a chef. I gained recognition for my work in the kitchen and later transitioned into television, hosting shows like 'A Cook's Tour' and 'No Reservations', where I explored global cuisines and cultures.",
+    "travel": "I spent a lot of time travelling and exploring different countries and cultures through their food. I hosted several travel and food shows, including A Cook's Tour, No Reservations and Parts Unknown, which allowed me to share my experiences with a global audience.", 
+    "achievement": "I received several awards and accolades throughout my career, including multiple Emmy Awards for my television work. I was also a bestselling author, with books like 'Kitchen Confidential' and 'Medium Raw' that offered insights into the culinary world."
+};
 
 /* ========================================
    chatbot message endpoint
@@ -44,7 +51,7 @@ app.post("/api/chatbot", (req, res) => {
         return res.status(400).json({
             error: "Message is required"
         });
-    }
+    };
 
     // Checks scripted replies for matching responses
     if (scriptedOutput[questionTrimmed]) {

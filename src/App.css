@@ -12,16 +12,18 @@ body {
   font-family: Arial, sans-serif;
   background: #D1CCBD;
   color: #566361;
+  overflow-y: hidden;
   overflow-x: hidden;
 }
 
 .app {
-  width: calc(100% - 32px);
-  max-width: 1000px;
-  min-height: 100vh;
-  margin: 0 auto;
-  padding: 30px 20px;
-  background: #D1CCBD;
+  width: 900px;
+  max-width: calc(100% - 20px);
+  margin: 40px auto;
+  padding: 25px;
+  background: #D1CCBD; /*border colour is page background color, change to make a border visable*/
+  border-radius: 12px;
+  overflow:hidden;
 }
 
 /* ========================================

@@ -4,7 +4,7 @@
 
 import { useState, useEffect, useRef } from 'react'
 import { useNavigate, useLocation } from 'react-router-dom';
-//import './App.css'
+import '../App.css'
 
 
 function Chatbot() {
@@ -188,10 +188,6 @@ function Chatbot() {
             <div className="chat-profile-info">
               <h2>Anthony Bourdain</h2>
             </div>
-
-            <span className="chat-topic-label">
-              {selectedTopic}
-            </span>
 
           </div>
 

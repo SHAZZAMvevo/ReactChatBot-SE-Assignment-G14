@@ -16,12 +16,13 @@ body {
 }
 
 .app {
-  width: calc(100% - 32px);
-  max-width: 1000px;
-  min-height: 100vh;
-  margin: 0 auto;
-  padding: 30px 20px;
-  background: #D1CCBD;
+  width: 900px;
+  max-width: calc(100% - 20px);
+  margin: 40px auto;
+  padding: 25px;
+  background: #D1CCBD; /*border colour is page background color, change to make a border visable*/
+  border-radius: 12px;
+  overflow:hidden;
 }
 
 /* ========================================
@@ -883,6 +884,33 @@ input:focus-visible {
   border-radius: 8px;
   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
   color: #3F4038;
+}
+
+.recipe-book-title {
+  height: 130px;
+  margin: 10px auto;
+  border-radius: 10px;
+  background: #9a9e84;
+  box-shadow: 0 15px 15px rgba(0, 0, 0, 0.12);
+}
+
+.recipe-book-title h1{
+  color: white;
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding-top: 25px;
+}
+
+.recipe-book-title h2{
+  margin: 0;
+  color: #EAE6DA;
+  font-size: 15px;
+  letter-spacing: 1.5px;
+}
+
+.recipe-book-title h4 {
+  font-size: 20px;
 }
 
 .recipe-book-heading {
@@ -1769,5 +1797,62 @@ input:focus-visible {
     padding: 16px;
     gap: 16px;
     border-radius: 14px;
+  }
+}
+
+/* ========================================
+   navigation bar - routing
+======================================== */
+
+.nav-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 20px;
+  background-color: #566361;
+  border-bottom: 3px solid #945E46;
+}
+
+/* navigation links */
+
+.nav-link {
+  color: #EAE6DA;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+/* hover effect */
+
+.nav-link:hover {
+  background-color: #737B4C;
+  color: #ffffff;
+}
+
+/* active page */
+
+.nav-link.active {
+  background-color: #737B4C;
+  color: #ffffff;
+  border-bottom: 2px solid #B8B298;
+}
+
+/* mobile navigation */
+
+@media (max-width: 600px) {
+  .nav-bar {
+    gap: 5px;
+    padding: 12px 5px;
+    flex-wrap: wrap;
+  }
+
+  .nav-link {
+    font-size: 13px;
+    padding: 8px 10px;
   }
 }

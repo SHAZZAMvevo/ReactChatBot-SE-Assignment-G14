@@ -228,6 +228,7 @@ async function handleQuestion(question) {
     setUserInput("");
   }
 
+  // Restarts chat interface
   function restartChat() {
     setMessages([
       {

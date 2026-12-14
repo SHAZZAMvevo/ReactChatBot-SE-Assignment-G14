@@ -34,7 +34,7 @@ const scriptedOutput = {
 /* ========================================
    chatbot message endpoint
 ======================================== */
-
+/* ============== rebuild in progress ====
 app.post("/api/chatbot", (req, res) => {
     const { message } = req.body;
     // Remove deadspace and normalise input

@@ -261,7 +261,7 @@ async function handleQuestion(question) {
               />
 
               <div className="hero-overlay">
-                <p>FOOD | TRAVEL | CULTURE</p>
+                <p>Your life is not a temple it's an amusement park. Enjoy the ride - Anthony Bourdain</p>
               </div>
             </div>
 

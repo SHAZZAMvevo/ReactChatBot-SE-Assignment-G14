@@ -740,6 +740,7 @@ input:focus-visible {
   font-weight: bold;
   letter-spacing: 2px;
   margin: 0;
+  text-align: center;
 }
 
 /* ========================================

@@ -1,9 +1,0 @@
-FrontEnd:
-- Accessibility:
-    > Alternative Colours
-    > Keyboard based functionality
-    How:
-        = Semantic HTML
-        = Documents Title
-        = UseEffect(s)
-        = Ensuring Focus (and Easy Keyboard Focus)

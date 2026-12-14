@@ -24,9 +24,9 @@ import '../App.css';
 
           </div>
 
-          <div className="recipe-book-heading">
-            <h2>Anthony Bourdain's Recipe Book</h2>
-            <p>A collection of flavours from around the world.</p>
+          <div className="recipe-book-title">
+            <h1>Anthony Bourdain's Recipe Book</h1>
+            <h2>A collection of flavours from around the world.</h2>
           </div>
 
           <div className="book-spread">
@@ -74,7 +74,6 @@ import '../App.css';
 
                       <div className="recipe-card-footer">
                         <span>View Recipe →</span>
-                        <span>Page {recipe.page}</span>
                       </div>
                     </div>
                   </button>

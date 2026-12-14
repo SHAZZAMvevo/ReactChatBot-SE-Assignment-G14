@@ -54,16 +54,6 @@ app.post("/api/chatbot", (req, res) => {
         });
     }
 
-    // IN BUILD - Improved word searching routine
-    // for (let item = 0; item < 4; item++) {
-    //     if (questionTrimmed.includes(wordIndex[item])) {
-    //         return res.json({
-    //             reply: wordIndex[item]
-    //         });
-    //         break
-    //     }
-    // }
-
     // Word searching question for engaging topics
     if (questionTrimmed.includes("early life") || questionTrimmed.includes("childhood")) {
         return res.json({

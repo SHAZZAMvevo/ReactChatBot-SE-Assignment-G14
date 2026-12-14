@@ -1,108 +1,30 @@
+import { Routes, Route, NavLink } from "react-router-dom";
 
-import { useState, useEffect, useRef } from 'react'
-import './App.css'
+import Splash from "./pages/splash";
+import Chatbot from "./pages/chatbot";
+import RecipeCoverPage from "./pages/recipecoverpage";
+import CookbookSpread from "./pages/cookbookspread";
+import Recipes from "./pages/recipes";
+
+
+/* ========================================
+   navigation link styling
+======================================== */
+
+// changes the appearance of links depending on which page is active
+const navLinkStyles = ({ isActive }) => ({
+  color: isActive ? '#007bff' : '#333',
+  textDecoration: isActive ? 'none' : 'underline',
+  fontWeight: isActive ? 'bold' : 'normal',
+  padding: '5px 10px'
+});
+
+
+/* ========================================
+   main app component
+======================================== */
 
 function App() {
-  const [page, setPage] = useState("home");
-  const [messages, setMessages] = useState([]);
-  const [userInput, setUserInput] = useState("");
-  const [selectedTopic, setSelectedTopic] = useState("");
-  const [isThinking, setIsThinking] = useState(false);
-  const chatWindowRef = useRef(null);
-  const bottomRef = useRef(null);
-
-  useEffect(() => {
-    bottomRef.current?.scrollIntoView({
-      behaviour: "smooth",
-      block: "end"
-    });
-  } , [messages, isThinking]);
-
-  // question pool
-  const questions = [
-    "Tell me about Anthony's early life",
-    "What are some of Anthony's major achievements?",
-    "Show me a recipe",
-  ];
-
-  // responses for the questions
-  const responses = {
-    "Tell me about Anthony's early life":
-      "Anthony Bourdain was born on June 25th, 1956 in Manhattan. He developed an interest in cooking at a young age from a holiday in France.",
-
-    "What are some of Anthony's major achievements?":
-      "Anthony became renowned for his transparent view of the culinary world, and his disdain for the commercialisation of cookings.",
-
-    "Show me a recipe":
-      "Let's explore a recipe inspired by Anthony Bourdain's travels. What would you like to cook?"
-  };
-
-  // chatbot functions
-
-  function openChat(topic) {
-    setSelectedTopic(topic);
-    setMessages([
-      {
-        sender: "bot",
-        text: "Welcome! What would you like to know about " + topic + "?",
-        time: new Date()
-      }
-    ]);
-    setPage("chat");
-  }
-
-  // handle question function
-  function handleQuestion(question) {
-    setMessages((previous) => [
-      ...previous,
-      { 
-        sender: "user", 
-        text: question, 
-        time: new Date()
-       },
-    ]);
-
-    setIsThinking(true);
-    setTimeout(() => {
-      setMessages((previous) => [
-        ...previous,
-        {
-          sender: "bot",
-          text: responses[question] ||
-            "I can help you explore Anthony's life, career and recipes.",
-          time: new Date()
-        }
-      ]);
-
-      setIsThinking(false);
-    }, 1500);
-   
-  }
-
-  // send message function
-  function sendMessage(event) {
-    event.preventDefault();
-
-    if (userInput.trim() === "") {
-      return;
-    }
-
-    handleQuestion(userInput);
-    setUserInput("");
-  }
-
-  // restart chat function
-  function restartChat() {
-    setMessages([
-      {
-        sender: "bot",
-        text: "Welcome back! What would you like to know about Anthony Bourdain?",
-        time: new Date()
-      }
-    ]);
-  }
-
-  //main page
   return (
     <div className="app">
 

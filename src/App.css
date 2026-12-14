@@ -1,22 +1,16 @@
-*{
+
+/* ========================================
+   global styling
+======================================== */
+
+* {
   box-sizing: border-box;
 }
-
-/* Colour Pallette:
-  - Page Background: #D1CCBD
-  - Text: #292929
-  - Header Background: #737B4C
-  - Header Text: #FFFFFF
-  - Button Background: #945E46
-  - Button Text: #FFFFFF
-*/
-
-/*main page body*/
 
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #D1CCBD;
+  background: #D1CCBD;
   color: #566361;
   overflow-y: hidden;
   overflow-x: hidden;
@@ -32,329 +26,330 @@ body {
   overflow:hidden;
 }
 
+/* ========================================
+   header
+======================================== */
+
 .header {
-  background-color: #737B4C;
+  background: #737B4C;
   color: white;
   text-align: center;
-  padding: 35px 20px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(86, 99, 97, 0.12);
+  padding: 45px 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(86, 99, 97, 0.15);
 }
 
 .header h1 {
-  margin: 0 0 10px;
-  font-size: 36px;
-  letter-spacing: 1px;
+  margin: 0 0 12px;
+  font-size: 38px;
   font-weight: 600;
+  letter-spacing: 1px;
 }
 
 .header p {
   margin: 0;
-  color: #B8B298;
-  font-size: 16px;
-  letter-spacing: 1px;
+  color: #EAE6DA;
+  font-size: 15px;
+  letter-spacing: 1.5px;
 }
 
-/*timestamps*/
-.message-time {
-  display: block;
-  font-size: 12px;
-  margin-top: 6px;
-  padding-bottom: -8px;
-  padding-right: 5px;
-  opacity: 0.8;
-  text-align: right;
-}
+/* ========================================
+   welcome page
+======================================== */
 
-/* welcome page styling */
 .welcome {
   background: #EAE6DA;
-  margin-top: 35px;
-  padding: 35px 35px;
-  border-radius: 12px;
+  margin-top: 28px;
+  padding: 55px 40px;
+  border-radius: 14px;
   text-align: center;
-  box-shadow: 0 4px 6px rgba(86, 99, 97, 0.12);
-  border: 1px solid rgba(86, 99, 97, 0.15);
+  border: 1px solid rgba(86, 99, 97, 0.12);
+  box-shadow: 0 5px 18px rgba(86, 99, 97, 0.10);
+}
+
+.welcome-image {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  margin-bottom: 30px;
 }
 
 .welcome h2 {
   color: #737B4C;
-  font-size: 28px;
-  margin-bottom: 15px;
+  font-size: 32px;
   font-weight: 600;
   letter-spacing: 0.3px;
-  line-height: 1.3;
-}
-
-.options {
-  justify-content: flex-start;
-  margin: 20px 0;
-}
-
-.welcome .options {
-  margin-top: 30px;
-  gap: 30px;
-  justify-content: center;
-}
-
-/*welcome page buttons, Get to Know Anthony + Explore Marco's Recipes*/
-.welcome .options button {
-  background: #945E46;
-  color: white;
-  padding: 15px 25px;
-  border-radius: 8px;
-  font-size: 16px;
-  transition: background 0.2 ease, transform 0.2 ease;
-  min-width: 180px;
-  box-shadow: 0 3px 8px rgba(86, 99, 97, 0.18);
-}
-
-.welcome .options button:hover {
-  background: #737B4C;
-  transform: translateY(-2px);
-}
-
-button {
-  background: #945E46;
-  color: white;
-  border: none;
-  padding: 14px 20px;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #737B4C;
-  transform: translateY(-2px);
-}
-
-
-/* chat page */
-.chat-page {
-  background: #EAE6DA;
-  margin-top: 25px;
-  padding: 30px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(86, 99, 97, 0.12);
-  min-width: 0;
-  max-width: 100%;
-}
-
-.chat-page h2 {
-  text-align: center;
-  color: #566361;
-  font-size: 25px;
-  font-weight: 600;
-  margin: 20px 0;
-}
-
-/* chat page buttons, user prompt options */
-.chat-page .options button {
-  background: #B8B298;
-  color: #566361;
-  border: 1px solid #945E46;
-  border-radius: 20px;
-  padding: 10px 16px;
-}
-
-.chat-page .options button:hover {
-  background: #737B4C;
-  color: white;
-  transform: translateY(-2px);
-}
-
-.chat-navigation {
-  display: flex;
-  justify-content: space-between;
-  margin-bottom: 20px;
-  align-items: center;
-  width: 100%;
-}
-
-.chat-page form {
-  display: flex;
-  gap: 10px;
-  margin-bottom: 20px;
-}
-
-.chat-page input {
-  flex: 1;
-  padding: 13px;
-  border: 1px solid #B8B298;
-  border-radius: 8px;
-  background: white;
-  color: #566361;
-  font-size: 15px;
-}
-
-.chat-page input:focus {
-  outline: 2px solid #737B4C;
-  border-color: #737B4C;
-}
-
-.chat-page form button {
-  padding: 13px 22px;
-  border-radius: 8px;
-}
-
-/* chat area styling */
-.chat-window {
-  background: #D1CCBD;
-  height: 400px;
-  max-height: 60vh;
-  overflow-y: auto;
-  width: 100%;
-  min-width: 0;
-  max-width: 100%;
-  overflow-x: hidden;
-  padding: 25px;
-  margin: 20px 0;
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-  border-radius: 12px;
-  border: 1px solid rgba(86, 99, 97, 0.15);
-  box-shadow: inset 0 1px 4px rgba(86,99,97,0.06);
-  align-items: stretch;
-}
-
-/* message styling */
-.message {
-  min-width: 0;
-  max-width: 75%;
-  overflow-wrap: anywhere;
-  width: auto;
-  white-space: normal;
-  box-sizing: border-box;
-}
-
-/*bot message styling*/
-.bot {
-  background: #B8B298;
-  color: #566361;
-  padding: 15px 18px;
-  border-radius: 12px 12px 12px 2px;
-  align-self: flex-start;
-  line-height: 1.6;
-  border: 1px solid rgba(86, 99, 97, 0.15);
-}
-
-/*user message styling*/
-.user {
-  background: #566361;
-  color: white;
-  padding: 15px 18px;
-  border-radius: 12px 12px 2px 12px;
-  align-self: flex-end;
-  max-width: 75%;
-  line-height: 1.6;
-  border: 1px solid rgba(86, 99, 97, 0.15);
-}
-
-
-@media (max-width: 600px) {
-  .chat-page {
-    padding: 20px;
-  }
-}
-
-.chat-page > button {
-  margin-top: 15px;
-  border-radius: 8px;
-  padding: 11px 18px;
-}
-
-.chat-page > button:hover {
-  background: #737B4C;
-  color: white;
-}
-
-/*to stop homepage buttons touching*/
-.welcome .options button + button {
-  margin-left: 30px;
+  line-height: 1.4;
+  margin: 0 0 18px;
+  margin-bottom: 18px;
+  letter-spacing: 0.2px;
 }
 
 .welcome p {
   color: #566361;
-  font-size: 19px;
-  line-height: 1.6;
+  font-size: 17px;
+  line-height: 1.7;
   margin: 12px 0;
-  line-height:1.7;
 }
 
 .welcome p:last-of-type {
-  font-weight: bold;
-  margin-top: 25px;
-  margin-bottom: 10px;
+  font-weight: 600;
+  margin-top: 28px;
 }
 
-
-
-/*mobile phone adaptation*/
-
-@media (max-width: 600px) {
-  .app {
-    margin: 15px auto;
-    padding: 10px;
-  }
-
-  .header {
-    padding: 25px 15px;
-  }
-
-  .header h1 {
-    font-size: 28px;
-  }
-
-  .welcome {
-    padding: 30px 20px;
-  }
-
-  .welcome h2 {
-    font-size: 23px;
-  }
-
-  .welcome .options {
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-  }
-
-  .welcome .options button {
-    width: 100%;
-    max-width: 280px;
-  }
-
-  .welcome .options button + button {
-    margin-left: 0;
-  }
+.welcome-description {
+  max-width: 650px;
+  margin: 0 auto !important;
+  font-size: 16px !important;
+  line-height: 1.8;
 }
 
+/* ========================================
+   decorative divider
+======================================== */
 
-/*decorative divider*/
 .decorative-divider {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 20px;
-  margin: 25px auto 30px;
-  color: #737B4C;
   max-width: 350px;
+  margin: 30px auto;
+  color: #737B4C;
 }
 
 .decorative-divider::before,
 .decorative-divider::after {
   content: "";
   flex: 1;
-  height: 2px;
+  height: 1px;
+  background: #B8B298;
+}
+
+/* ========================================
+   buttons
+======================================== */
+
+button {
+  background: #945E46;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #737B4C;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(86, 99, 97, 0.15);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #737B4C;
+  outline-offset: 3px;
+}
+
+/* ========================================
+   homepage options
+======================================== */
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.welcome .options {
+  margin-top: 35px;
+}
+
+.welcome .options button {
+  min-width: 190px;
+  padding: 16px 25px;
+  font-size: 15px;
+  box-shadow: 0 3px 9px rgba(86, 99, 97, 0.15);
+}
+
+/* ========================================
+   chat page
+======================================== */
+
+.chat-page {
+  background: #EAE6DA;
+  margin-top: 28px;
+  padding: 35px;
+  border-radius: 14px;
+  border: 1px solid rgba(86, 99, 97, 0.12);
+  box-shadow: 0 5px 18px rgba(86, 99, 97, 0.10);
+  min-width: 0;
+  max-width: 100%;
+}
+
+
+.chat-page h2 {
+  text-align: center;
+  color: #737B4C;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 25px 0 30px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #B8B298;
+}
+
+/* ========================================
+   chat navigation
+======================================== */
+
+.chat-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.chat-navigation button {
+  padding: 12px 19px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+/* back to Home */
+
+.chat-navigation button:first-child {
+  background: transparent;
+  color: #566361;
+  border: 1px solid #B8B298;
+}
+
+.chat-navigation button:first-child:hover {
+  background: #EAE6DA;
+  color: #566361;
+  transform: translateY(-2px);
+  box-shadow: none;
+}
+
+/* restart conversation */
+
+.chat-navigation button:last-child {
+  background: #945E46;
+  color: #FFFFFF;
+}
+
+.chat-navigation button:last-child:hover {
   background: #737B4C;
 }
 
-.decorative-divider span {
-  font-size: 30px;
+@media (max-width: 600px) {
+  .chat-navigation button {
+    padding: 10px 13px;
+    font-size: 12px;
+  }
 }
 
-/*typing-indicator*/
+
+/* ========================================
+   chat window
+======================================== */
+
+.chat-window {
+  background: #D1CCBD;
+  height: 420px;
+  max-height: 60vh;
+  width: 100%;
+  min-width: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 22px;
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(86, 99, 97, 0.15);
+  box-shadow: inset 0 2px 5px rgba(86, 99, 97, 0.05);
+}
+
+/* ========================================
+   message bubbles
+======================================== */
+
+.message {
+  width: fit-content;
+  max-width: 75%;
+  min-width: 0;
+  padding: 16px 20px;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+  border: 1px solid rgba(86, 99, 97, 0.12);
+  box-shadow: 0 2px 5px rgba(86, 99, 97, 0.06);
+}
+
+.message strong {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.message p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* bot messages are aligned to the left, user messages to the right */
+.bot {
+  background: #B8B298;
+  color: #566361;
+  align-self: flex-start;
+  border-radius: 12px 12px 12px 3px;
+}
+
+.user {
+  background: #566361;
+  color: white;
+  align-self: flex-end;
+  border-radius: 12px 12px 3px 12px;
+}
+
+/* ========================================
+   message timestamps
+======================================== */
+
+.message-time {
+  display: block;
+  font-size: 11px;
+  margin-top: 8px;
+  padding-right: 3px;
+  opacity: 0.75;
+  text-align: right;
+}
+
+/* ========================================
+   typing indicator
+======================================== */
 
 .typing-indicator {
   display: flex;
@@ -364,7 +359,7 @@ button:hover {
   width: fit-content;
 }
 
-.typing-indicator span{
+.typing-indicator span:not(.visually-hidden) {
   width: 7px;
   height: 7px;
   background: #566361;
@@ -392,7 +387,6 @@ button:hover {
   }
 }
 
-/*hides text visually without hiding from screen readers*/
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -405,9 +399,1461 @@ button:hover {
   border: 0;
 }
 
-/*focus outline for accessibility*/
-button:focus-visible,
-input:focus-visible {
-  outline: 3px solid #737B4C;
-  outline-offset: 3px;
+/* ========================================
+   suggested questions
+======================================== */
+
+.chat-page .options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.chat-page .options button {
+  background: #EAE6DA;
+  color: #566361;
+  border: 1px solid #B8B298;
+  border-radius: 25px;
+  padding: 12px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.2s ease,
+              color 0.2s ease,
+              border-color 0.2s ease,
+              transform 0.2s ease;
+}
+
+.chat-page .options button:hover:not(:disabled) {
+  background: #737B4C;
+  color: white;
+  border-color: #737B4C;
+}
+
+/* ========================================
+   message input
+======================================== */
+
+.chat-page form {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0 12px;
+  width: 100%;
+  align-items: center;
+}
+
+.chat-page input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px 18px;
+  border: 1px solid #B8B298;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: #566361;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chat-page input:focus {
+  outline: none;
+  border-color: #737B4C;
+  box-shadow: 0 0 0 3px rgba(115, 123, 76, 0.18);
+}
+
+.chat-page form button {
+  padding: 13px 23px;
+}
+
+/* ========================================
+   clear input button
+======================================== */
+
+.chat-page .clear-input {
+  background: #B8B298;
+  color: #566361;
+  border: 1px solid #B8B298;
+  padding: 14px 18px;
+  border-radius: 10px;
+}
+
+.chat-page .clear-input:hover:not(:disabled) {
+  background: #737B4C;
+  color: white;
+}
+
+.chat-page form button[type="submit"] {
+  padding: 14px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* ========================================
+   character counter
+======================================== */
+
+.character-count {
+  text-align: right;
+  font-size: 12px;
+  color: #737B4C;
+  margin: 0 2px 15px;
+}
+
+/* ========================================
+   chat window scrollbar styling
+======================================== */
+
+.chat-window::-webkit-scrollbar {
+  width: 7px;
+}
+
+.chat-window::-webkit-scrollbar-track {
+  background: #D1CCBD;
+  border-radius: 10px;
+}
+
+.chat-window::-webkit-scrollbar-thumb {
+  background: #B8B298;
+  border-radius: 10px;
+}
+
+.chat-window::-webkit-scrollbar-thumb:hover {
+  background: #737B4C;
+}
+
+.chat-window {
+  scrollbar-width: thin;
+  scrollbar-color: #B8B298 #D1CCBD;
+}
+
+/* ========================================
+   mobile responsiveness
+======================================== */
+
+@media (max-width: 600px) {
+
+  .app {
+    width: 100%;
+    padding: 15px 12px;
+  }
+
+  .hero-image {
+    height: 190px;
+  }
+
+  .header {
+    padding: 30px 15px;
+  }
+
+  .header h1 {
+    font-size: 29px;
+  }
+
+  .header p {
+    font-size: 13px;
+  }
+
+  .welcome {
+    padding: 35px 20px;
+    margin-top: 18px;
+  }
+
+  .welcome h2 {
+    font-size: 23px;
+  }
+
+  .welcome p {
+    font-size: 15px;
+  }
+
+  .welcome .options {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .welcome .options button {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .chat-page {
+    padding: 18px 14px;
+    margin-top: 18px;
+  }
+
+  .chat-page h2 {
+    font-size: 21px;
+  }
+
+  .chat-navigation button {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .chat-window {
+    height: 380px;
+    padding: 14px;
+  }
+
+  .message {
+    max-width: 90%;
+    padding: 12px 14px;
+  }
+
+  .chat-page .options {
+    gap: 8px;
+  }
+
+  .chat-page .options button {
+    font-size: 12px;
+    padding: 9px 12px;
+  }
+
+  .chat-page form {
+    gap: 6px;
+  }
+
+  .chat-page input {
+    padding: 12px 10px;
+    font-size: 13px;
+  }
+
+  .chat-page form button,
+  .chat-page .clear-input {
+    padding: 11px 12px;
+    font-size: 12px;
+  }
+
+  .feature-cards {
+  grid-template-columns: 1fr;
+  gap: 15px;
+  }
+
+.feature-card {
+  height: 190px;
+  }
+
+.welcome {
+  padding: 25px 16px;
+  }
+
+.hero-image {
+  height: 190px;
+  margin-bottom: 25px;
+  }
+
+.welcome h2 {
+  font-size: 23px;
+  line-height: 1.4;
+  }
+
+.welcome-description {
+  font-size: 14px !important;
+  line-height: 1.7;
+  }
+
+.decorative-divider {
+  max-width: 240px;
+  margin: 22px auto;
+  }
+
+.decorative-divider svg {
+  width: 30px;
+  height: 30px;
+  }
+
+.feature-cards {
+  grid-template-columns: 1fr;
+  gap: 14px;
+  }
+
+.feature-card {
+  height: 180px;
+  }
+
+.feature-card-content strong {
+  font-size: 18px;
+  }
+
+.site-footer {
+  padding: 25px 10px;
+  }
+  }
+
+.chat-page .options {
+  gap: 8px;
+  }
+
+.chat-page .options button {
+  font-size: 12px;
+  padding: 10px 14px;
+  }
+
+/* ========================================
+   reduced motion
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ========================================
+  homepage photo (hero image)
+======================================== */
+
+.hero-image {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 35px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+  background: linear-gradient(
+    to top,
+    rgba(41, 41, 41, 0.65),
+    transparent 55%
+  );
+}
+
+.hero-overlay p {
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin: 0;
+  text-align: center;
+}
+
+/* ========================================
+  homepage feature cards
+======================================== */
+
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.feature-card {
+  position: relative;
+  padding: 0;
+  height: 230px;
+  overflow: hidden;
+  border-radius: 12px;
+  text-align: left;
+  background: #566361;
+  box-shadow: 0 4px 12px rgba(86, 99, 97, 0.15);
+}
+
+.feature-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.feature-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(41, 41, 41, 0.85),
+    transparent 75%
+  );
+}
+
+.feature-card-content {
+  position: absolute;
+  z-index: 1;
+  bottom: 20px;
+  left: 20px;
+  right: 15px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.feature-card-content strong {
+  font-size: 20px;
+}
+
+.feature-card-content small {
+  font-size: 13px;
+  color: #EAE6DA;
+}
+
+.feature-card:hover {
+  background: #566361;
+}
+
+.feature-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ========================================
+  homepage footer
+======================================== */
+
+.site-footer {
+  text-align: center;
+  padding: 30px 15px 15px;
+  margin-top: 20px;
+  color: #566361;
+}
+
+.site-footer p {
+  color: #737B4C;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.site-footer span {
+  display: block;
+  font-size: 13px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.site-footer small {
+  display: block;
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+/* ========================================
+  message sender identity
+======================================== */
+
+.message-sender {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.bot-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: #737B4C;
+  color: white;
+  border-radius: 50%;
+  font-size: 14px;
+}
+
+
+/* ========================================
+   recipe book style page
+======================================== */
+
+.recipe-book-page {
+  background: #EAE6DA;
+  padding: 40px;
+  margin: 30px auto;
+  max-width: 900px;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+  color: #3F4038;
+}
+
+.recipe-book-title {
+  height: 130px;
+  margin: 10px auto;
+  border-radius: 10px;
+  background: #9a9e84;
+  box-shadow: 0 15px 15px rgba(0, 0, 0, 0.12);
+}
+
+.recipe-book-title h1{
+  color: white;
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding-top: 25px;
+}
+
+.recipe-book-title h2{
+  margin: 0;
+  color: #EAE6DA;
+  font-size: 15px;
+  letter-spacing: 1.5px;
+}
+
+.recipe-book-title h4 {
+  font-size: 20px;
+}
+
+.recipe-book-heading {
+  text-align: center;
+  padding: 45px 20px;
+  margin: 30px 0;
+  background: #B8B298;
+  border: 1px solid #945E46;
+}
+
+.recipe-book-heading p:first-child {
+  letter-spacing: 3px;
+  font-size: 12px;
+  color: #566361;
+}
+
+.recipe-book-heading h2 {
+  font-size: 32px;
+  margin: 15px 0;
+  color: #3F4038;
+}
+
+.recipe-book-page h3 {
+  color: #737B4C;
+  margin: 25px 0 15px;
+}
+
+.recipe-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.recipe-card {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: 0;
+  background: #F5F1E7;
+  border: 1px solid #D1CCBD;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  color: #3F4038;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recipe-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.recipe-card div {
+  padding: 18px;
+}
+
+.recipe-card small {
+  color: #737B4C;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.recipe-card h4 {
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+.recipe-card p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.recipe-card span {
+  display: inline-block;
+  margin-top: 10px;
+  color: #945E46;
+  font-weight: bold;
+}
+
+/* ========================================
+   individual recipe pages
+======================================== */
+
+.recipe-image {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin: 20px 0;
+}
+
+.recipe-details {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 35px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #B8B298;
+}
+
+.recipe-details section {
+  line-height: 1.8;
+}
+
+.recipe-details li {
+  padding: 5px 0;
+}
+
+@media (max-width: 650px) {
+  .recipe-book-page {
+    padding: 20px;
+    margin: 15px auto;
+  }
+
+  .recipe-book-heading {
+    padding: 30px 15px;
+  }
+
+  .recipe-book-heading h2 {
+    font-size: 24px;
+  }
+
+  .recipe-list {
+    grid-template-columns: 1fr;
+  }
+
+  .recipe-details {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+/* ========================================
+   recipe book page navigation
+======================================== */
+
+.recipe-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #B8B298;
+}
+
+.recipe-navigation button {
+  background: #737B4C;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.recipe-navigation button:hover:not(:disabled) {
+  background: #566361;
+}
+
+.recipe-navigation button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.recipe-navigation span {
+  color: #945E46;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+@media (max-width: 500px) {
+  .recipe-navigation {
+    flex-wrap: wrap;
+  }
+
+  .recipe-navigation span {
+    order: -1;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.recipe-navigation-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.recipe-navigation-top button {
+  background: #737B4C;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.recipe-navigation-top button:hover {
+  background: #566361;
+}
+
+@media (max-width: 500px) {
+  .recipe-navigation-top {
+    flex-wrap: wrap;
+  }
+}
+
+/* ========================================
+   recipe book page footer
+======================================== */
+
+.recipe-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #D1CCBD;
+  padding-top: 12px;
+  margin-top: 12px;
+}
+
+.recipe-card-footer span:last-child {
+  color: #566361;
+  font-size: 12px;
+  font-weight: normal;
+  font-style: italic;
+}
+
+
+/* ========================================
+   recipe book cover page
+======================================== */
+
+.recipe-cover {
+  max-width: 750px;
+  min-height: 650px;
+  margin: 35px auto;
+  padding: 25px;
+  background-image:
+    linear-gradient(rgba(30, 42, 30, 0.65), rgba(30, 42, 30, 0.75)),
+    url("/images/recipe-cover.jpg");
+  background-size: cover;
+  background-position: center;
+  border: 8px solid #945E46;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #EAE6DA;
+}
+
+.cover-content {
+  width: 100%;
+  min-height: 540px;
+  border: 1px solid #B8B298;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.cover-label {
+  letter-spacing: 4px;
+  font-size: 12px;
+  color: #B8B298;
+}
+
+.cover-content h2 {
+  font-size: 38px;
+  letter-spacing: 3px;
+  margin: 35px 0 15px;
+}
+
+.cover-divider {
+  width: 100px;
+  height: 2px;
+  background: #B8B298;
+  margin: 20px auto;
+}
+
+.cover-content h3 {
+  font-size: 24px;
+  letter-spacing: 6px;
+}
+
+.cover-description {
+  max-width: 350px;
+  line-height: 1.8;
+  margin: 20px 0 35px;
+}
+
+.open-book-button {
+  background: #B8B298;
+  color: #3F4038;
+  border: none;
+  padding: 14px 30px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: background 0.2s ease;
+}
+
+.open-book-button:hover {
+  background: #EAE6DA;
+}
+
+@media (max-width: 600px) {
+  .recipe-cover {
+    min-height: 500px;
+    padding: 15px;
+  }
+
+  .cover-content {
+    min-height: 440px;
+    padding: 15px;
+  }
+
+  .cover-content h2 {
+    font-size: 27px;
+  }
+}
+
+
+/* ========================================
+   open cookbook page
+======================================== */
+
+.book-spread {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1000px;
+  margin: 35px auto;
+  background: #D1CCBD;
+  padding: 12px;
+  border-radius: 5px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ========================================
+   individual book pages
+======================================== */
+
+.book-page {
+  position: relative;
+  min-width: 0;
+  background: #F5F1E7;
+  padding: 35px 25px 60px;
+  min-height: 520px;
+  box-shadow: inset 0 0 20px rgba(100, 80, 50, 0.08);
+}
+
+.book-page:first-child {
+  border-right: 1px solid #C5BDAA;
+  background: linear-gradient(to right, #EAE6DA, #F5F1E7);
+}
+
+.book-page:last-child {
+  background: linear-gradient(to left, #EAE6DA, #F5F1E7);
+}
+
+.book-page-label {
+  color: #737B4C;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.book-page h3 {
+  text-align: center;
+  font-size: 28px;
+  color: #3F4038;
+  border-bottom: 1px solid #B8B298;
+  padding-bottom: 15px;
+}
+
+.book-introduction {
+  line-height: 1.9;
+  text-align: center;
+  margin: 35px 10px;
+  color: #566361;
+}
+
+.contents-decoration {
+  text-align: center;
+  color: #945E46;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 70px;
+}
+
+.book-page-number {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #945E46;
+  font-size: 13px;
+}
+
+.book-page .recipe-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.book-page .recipe-card {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  box-shadow: none;
+  border: none;
+  border-bottom: 1px solid #D1CCBD;
+  border-radius: 0;
+  background: transparent;
+}
+
+.book-page .recipe-card:hover {
+  transform: translateY(-2px);
+  box-shadow: none;
+}
+
+.book-page .recipe-card img {
+  height: 110px;
+}
+
+.book-page .recipe-card div {
+  padding: 5px 10px;
+}
+
+.book-page .recipe-card h4 {
+  font-size: 16px;
+  margin: 5px 0;
+  color:#3F4038;
+}
+
+.book-page .recipe-card p {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.book-page .recipe-card-footer {
+  margin-top: 5px;
+  padding-top: 5px;
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  .book-spread {
+    grid-template-columns: 1fr;
+    padding: 8px;
+  }
+
+  .book-page {
+    min-height: auto;
+    padding: 25px 18px 55px;
+  }
+
+  .book-page:first-child {
+    border-right: none;
+    border-bottom: 1px solid #C5BDAA;
+  }
+
+  .contents-decoration {
+    margin: 35px 0;
+  }
+}
+
+
+/* ========================================
+   modern chatbot styling
+   overwrites exisitng chat page styles
+======================================== */
+
+.chat-page {
+  background: #F5F1E7;
+  padding: 32px;
+  border: 1px solid rgba(86, 99, 97, 0.12);
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(86, 99, 97, 0.08);
+}
+
+/* chat heading */
+
+.chat-page h2 {
+  color: #566361;
+  font-size: 26px;
+  font-weight: 700;
+  text-align: left;
+  margin: 15px 0 22px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #D1CCBD;
+}
+
+/* chat conversation area */
+
+.chat-window {
+  background: #EAE6DA;
+  height: 480px;
+  max-height: 65vh;
+  padding: 28px;
+  gap: 20px;
+  border: 1px solid #D1CCBD;
+  border-radius: 16px;
+  box-shadow: none;
+}
+
+/* message bubbles */
+
+.message {
+  max-width: 72%;
+  padding: 17px 20px;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 3px 10px rgba(86, 99, 97, 0.07);
+  line-height: 1.7;
+}
+
+.message strong {
+  font-size: 12px;
+  letter-spacing: 0.4px;
+  margin-bottom: 8px;
+}
+
+.message p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* anthony's messages */
+
+.bot {
+  background: #FFFFFF;
+  color: #566361;
+  border-radius: 16px 16px 16px 4px;
+}
+
+/* user messages */
+
+.user {
+  background: #737B4C;
+  color: #FFFFFF;
+  border-radius: 16px 16px 4px 16px;
+}
+
+/* message sender */
+
+.message-sender {
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* anthony's avatar */
+
+.bot-icon {
+  width: 28px;
+  height: 28px;
+  background: #737B4C;
+  border-radius: 50%;
+}
+
+/* suggested questions */
+
+.chat-page .options {
+  gap: 10px;
+  margin: 24px 0;
+}
+
+.chat-page .options button {
+  background: #FFFFFF;
+  color: #566361;
+  border: 1px solid #D1CCBD;
+  border-radius: 30px;
+  padding: 12px 17px;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.chat-page .options button:hover:not(:disabled) {
+  background: #737B4C;
+  color: white;
+  border-color: #737B4C;
+  transform: translateY(-2px);
+}
+
+
+/* suggested questions heading */
+
+.suggested-heading {
+  color: #737B4C;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 25px 0 12px;
+  text-transform: uppercase;
+}
+
+.chat-page .options {
+  margin-top: 10px;
+  margin-bottom: 28px;
+}
+
+
+/* message composer */
+
+.chat-page form {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+  padding: 8px;
+  background: #FFFFFF;
+  border: 1px solid #D1CCBD;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(86, 99, 97, 0.06);
+}
+
+.chat-page input {
+  background: transparent;
+  border: none;
+  padding: 13px 15px;
+  font-size: 14px;
+}
+
+.chat-page input:focus {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+
+.chat-page form button[type="submit"] {
+  border-radius: 10px;
+  padding: 13px 24px;
+  background: #737B4C;
+}
+
+.chat-page form button[type="submit"]:hover:not(:disabled) {
+  background: #566361;
+}
+
+@media (max-width: 600px) {
+  .chat-page {
+    padding: 18px 14px;
+    border-radius: 14px;
+  }
+
+  .chat-page h2 {
+    font-size: 22px;
+  }
+
+  .chat-window {
+    height: 420px;
+    padding: 15px;
+  }
+
+  .message {
+    max-width: 90%;
+    padding: 13px 15px;
+  }
+
+  .chat-page form {
+    gap: 5px;
+    padding: 5px;
+  }
+}
+
+
+/* ========================================
+   chatbot profile header
+======================================== */
+
+.chat-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 5px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #D1CCBD;
+}
+
+.chat-profile-avatar {
+  width: 58px;
+  height: 58px;
+  min-width: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #737B4C;
+  color: #FFFFFF;
+  border-radius: 50%;
+}
+
+.chat-profile-info {
+  flex: 1;
+}
+
+.chat-profile-info h2 {
+  margin: 0;
+  padding: 0;
+  border: none;
+  text-align: left;
+  font-size: 22px;
+  color: #566361;
+}
+
+.chat-profile-info p {
+  margin: 5px 0 0;
+  font-size: 13px;
+  color: #737B4C;
+}
+
+.chat-topic-label {
+  background: #EAE6DA;
+  color: #566361;
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .chat-profile-header {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .chat-profile-info h2 {
+    font-size: 19px;
+  }
+
+  .chat-topic-label {
+    width: 100%;
+  }
+}
+
+
+/* ========================================
+   refined message composer
+======================================== */
+
+.chat-page form {
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background: #FFFFFF;
+  border: 1px solid #D1CCBD;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(86, 99, 97, 0.07);
+}
+
+.chat-page input {
+  flex: 1;
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 14px;
+  color: #566361;
+  font-size: 15px;
+}
+
+.chat-page input::placeholder {
+  color: #99998D;
+}
+
+.chat-page .clear-input {
+  background: transparent;
+  color: #737B4C;
+  border: none;
+  padding: 10px;
+  font-size: 12px;
+}
+
+.chat-page .clear-input:hover:not(:disabled) {
+  background: #EAE6DA;
+  color: #566361;
+  transform: none;
+  box-shadow: none;
+}
+
+.chat-page form button[type="submit"] {
+  min-width: 90px;
+  min-height: 44px;
+  border-radius: 11px;
+  background: #737B4C;
+}
+
+.chat-page form button[type="submit"]:hover:not(:disabled) {
+  background: #566361;
+}
+
+
+/* ========================================
+   improved message readability
+======================================== */
+
+.message {
+  max-width: 75%;
+  padding: 19px 22px;
+  line-height: 1.75;
+}
+
+.message p {
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.75;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.bot {
+  border-radius: 16px 16px 16px 5px;
+}
+
+.user {
+  border-radius: 16px 16px 5px 16px;
+}
+
+.message-time {
+  display: block;
+  margin-top: 12px;
+  font-size: 11px;
+  opacity: 0.65;
+}
+
+@media (max-width: 600px) {
+  .message {
+    max-width: 90%;
+    padding: 14px 16px;
+  }
+
+  .message p {
+    font-size: 14px;
+  }
+}
+
+
+/* ========================================
+   refined conversation window
+======================================== */
+
+.chat-window {
+  height: 500px;
+  max-height: 65vh;
+  padding: 30px;
+  gap: 22px;
+  background: #F5F1E7;
+  border: 1px solid #D1CCBD;
+  border-radius: 18px;
+  box-shadow: inset 0 2px 8px rgba(86, 99, 97, 0.04);
+  scroll-behavior: smooth;
+}
+
+/* keep messages comfortably spaced */
+
+.chat-window .message {
+  flex-shrink: 0;
+  margin: 2px 0;
+}
+
+/* gives replies a little more room */
+
+.chat-window .bot {
+  margin-right: auto;
+}
+
+/* keep user messages on the right */
+
+.chat-window .user {
+  margin-left: auto;
+}
+
+/* mobile sizing */
+
+@media (max-width: 600px) {
+  .chat-window {
+    height: 440px;
+    max-height: 65vh;
+    padding: 16px;
+    gap: 16px;
+    border-radius: 14px;
+  }
+}
+
+/* ========================================
+   navigation bar - routing
+======================================== */
+
+.nav-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 20px;
+  background-color: #566361;
+  border-bottom: 3px solid #945E46;
+}
+
+/* navigation links */
+
+.nav-link {
+  color: #EAE6DA;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+/* hover effect */
+
+.nav-link:hover {
+  background-color: #737B4C;
+  color: #ffffff;
+}
+
+/* active page */
+
+.nav-link.active {
+  background-color: #737B4C;
+  color: #ffffff;
+  border-bottom: 2px solid #B8B298;
+}
+
+/* mobile navigation */
+
+@media (max-width: 600px) {
+  .nav-bar {
+    gap: 5px;
+    padding: 12px 5px;
+    flex-wrap: wrap;
+  }
+
+  .nav-link {
+    font-size: 13px;
+    padding: 8px 10px;
+  }
 }

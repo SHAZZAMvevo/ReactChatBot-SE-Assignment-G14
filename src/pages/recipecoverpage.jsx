@@ -2,11 +2,7 @@
         recipe cover page
 ======================================== */
 
-<<<<<<< HEAD
 import { useNavigate } from 'react-router-dom'
-=======
-import { useState, useEffect, useRef } from 'react'
->>>>>>> 547c767701664093a93b4477d954836c257fe038
 import '../App.css'
 
   function RecipeCoverPage() {

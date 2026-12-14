@@ -1,11 +1,6 @@
 /* ========================================
         individual recipe page
 ======================================== */
-<<<<<<< HEAD
-=======
-import { useState, useEffect, useRef } from 'react'
-import '../App.css'
->>>>>>> 547c767701664093a93b4477d954836c257fe038
 
 import { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';

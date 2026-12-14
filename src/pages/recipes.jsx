@@ -1,6 +1,11 @@
 /* ========================================
         individual recipe page
 ======================================== */
+<<<<<<< HEAD
+=======
+import { useState, useEffect, useRef } from 'react'
+import '../App.css'
+>>>>>>> 547c767701664093a93b4477d954836c257fe038
 
 import { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
@@ -30,9 +35,15 @@ function Recipes() {
 
           </div>
 
-          <h2>{recipes[selectedRecipe].title}</h2>
-
-          <p>{recipes[selectedRecipe].category}</p>
+          <h1 className='recipe-book-title'>
+            <h1>
+              {recipes[selectedRecipe].title}
+            </h1>
+            <h4/>
+            <h2>
+              {recipes[selectedRecipe].category}
+            </h2>
+          </h1>
 
           <img
             src={recipes[selectedRecipe].image}

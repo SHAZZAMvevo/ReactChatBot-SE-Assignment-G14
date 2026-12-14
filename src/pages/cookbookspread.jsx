@@ -2,9 +2,14 @@
         recipe cookbook spread page
 ======================================== */
 
+<<<<<<< HEAD
 import { useNavigate} from 'react-router-dom';
 import { recipes } from '../recipesData';
 import '../App.css';
+=======
+import { useState, useEffect, useRef } from 'react'
+import '../App.css'
+>>>>>>> 547c767701664093a93b4477d954836c257fe038
 
   function CookbookSpread() {
     const navigate = useNavigate();

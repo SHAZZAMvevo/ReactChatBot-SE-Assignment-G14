@@ -4,7 +4,9 @@
 
     A React Web App serviced by an Express Backend and Json database.
 
-    This Chatbot experience lets a user converse with and learn about the world famous journalist and chef Anthony Bourdain as well as explore some of his favourite recipes and meals that he enjoyed throughout his travels.
+    This Chatbot experience lets a user converse with and learn about the world famous journalist and 
+    chef Anthony Bourdain as well as explore some of his favourite recipes and meals that he enjoyed 
+    throughout his travels.
 
 
 💻 Running

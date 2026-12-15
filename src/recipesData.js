@@ -105,7 +105,7 @@ export const recipes = [
       ]
     },
     {
-      title: "Lorem ipsum dolor",
+      title: "orem ipsum dolor",
       category: "Lorem ipsum",
       description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae lacus et massa rutrum eleifend.",
       image: "/images/granola.jpg",
@@ -132,7 +132,7 @@ export const recipes = [
       ]
     },
     {
-      title: "Lorem ipsum dolor",
+      title: "rem ipsum dolor",
       category: "Lorem ipsum",
       description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae lacus et massa rutrum eleifend.",
       image: "/images/cheesecake.jpg",

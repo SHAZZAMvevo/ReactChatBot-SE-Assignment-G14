@@ -38,7 +38,7 @@ if (!recipe) {
 
           </div>
 
-          <h1 className='recipe-book-title'>
+          <div className='recipe-book-title'>
             <h1>
               {recipes[selectedRecipe].title}
             </h1>
@@ -46,7 +46,7 @@ if (!recipe) {
             <h2>
               {recipes[selectedRecipe].category}
             </h2>
-          </h1>
+          </div>
 
           <img
             src={recipes[selectedRecipe].image}

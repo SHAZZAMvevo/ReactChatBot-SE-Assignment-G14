@@ -17,4 +17,16 @@
         
     To Quit from Dev mode
         - To quit, in the node.js CLI Ctrl+C then Y
-
+Dependencies:
+    +-- @eslint/js@10.0.1
+    +-- @types/react-dom@19.3.0
+    +-- @types/react@19.3.0
+    +-- @vitejs/plugin-react@6.1.2
+    +-- eslint-plugin-react-hooks@7.1.1
+    +-- eslint-plugin-react-refresh@0.5.7
+    +-- eslint@10.15.0
+    +-- globals@17.13.0
+    +-- react-dom@19.3.1
+    +-- react-router-dom@7.18.7
+    +-- react@19.3.1
+    `-- vite@8.3.5

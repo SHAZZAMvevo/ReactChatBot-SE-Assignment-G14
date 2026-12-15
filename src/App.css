@@ -1984,3 +1984,16 @@ input:focus-visible {
     padding: 8px 10px;
   }
 }
+
+/* ========================================
+    keyboard navigation focus styling
+======================================== */
+
+.nav-link:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #945E46;
+  outline-offset: 4px;
+  border-radius: 4px;
+}

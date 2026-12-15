@@ -909,7 +909,7 @@ input:focus-visible {
 
 .recipe-book-title h2{
   margin: 0;
-  color: #EAE6DA;
+  color: white;
   font-size: 15px;
   letter-spacing: 1.5px;
   text-align: center;
@@ -1451,7 +1451,7 @@ input:focus-visible {
   overflow-x: hidden;
   border: 10px solid rgba(86, 99, 97, 0.15);
   border-radius: 10px;
-  max-height: 600px;
+  max-height: 525px;
 }
 
 .recipe-page .recipe-page-card {

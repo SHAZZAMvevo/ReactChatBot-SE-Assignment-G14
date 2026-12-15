@@ -23,16 +23,6 @@ app.get("/", (req, res) => {
     });
 
 /* ========================================
-   chatbot replies storage
-   All check values should be lowercase!!!
-======================================== */
-const scriptedOutput = {
-    "tell me about your early life": "I was born on June 25th, 1956 in Manhattan. I developed an interest in cooking at a young age from a holiday in France.",
-    "what are some of your achievements?": "I became renowned for my transparent view of the culinary world, and my disdain for the commercialisation of cookings.",
-    "let's explore some of your recipes!": "Let's explore a recipe inspired by my travels. What would you like to cook?"
-};
-
-/* ========================================
    chatbot message endpoint
 ======================================== */
 
@@ -48,9 +38,9 @@ app.post("/api/chatbot", (req, res) => {
     }
 
     // Checks scripted replies for matching responses
-    if (replies[questionTrimmed]) {
+    if (replies["scripted"][questionTrimmed]) {
         return res.json({
-            reply: replies[questionTrimmed]
+            reply: replies["scripted"][questionTrimmed]
         });
     }
 
@@ -78,7 +68,7 @@ app.post("/api/chatbot", (req, res) => {
     // Dead end response
     else {
         return res.json({
-            reply: replies["none"]
+            reply: replies["oops"]["1"]
         });
     };
         

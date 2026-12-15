@@ -890,8 +890,8 @@ input:focus-visible {
 }
 
 .recipe-book-title {
-  height: 130px;
-  margin: 10px auto;
+  height: 130px auto;
+  margin: 20px auto;
   border-radius: 10px;
   background: #9a9e84;
   box-shadow: 0 15px 15px rgba(0, 0, 0, 0.12);
@@ -917,6 +917,10 @@ input:focus-visible {
 
 .recipe-book-title h4 {
   font-size: 20px;
+}
+
+.recipe-book-title h5 {
+  height: 2px;
 }
 
 .recipe-book-heading {

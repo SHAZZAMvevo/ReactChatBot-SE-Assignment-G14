@@ -33,6 +33,7 @@ import '../App.css';
           <div className="recipe-book-title">
             <h1>Anthony Bourdain's Recipe Book</h1>
             <h2>A collection of flavours from around the world.</h2>
+            <h5></h5>
           </div>
 
           <div className="book-spread">

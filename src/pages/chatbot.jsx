@@ -52,6 +52,7 @@ function Chatbot() {
         "What are some of your achievements?",
         "Tell me about your early life",
         "Let's explore some of your recipes!",
+        "Give me a quote."
     ];
 
 

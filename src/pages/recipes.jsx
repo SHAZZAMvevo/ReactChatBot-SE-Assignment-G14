@@ -46,6 +46,7 @@ if (!recipe) {
             <h2>
               {recipes[selectedRecipe].category}
             </h2>
+            <h5></h5>
           </div>
 
           <img

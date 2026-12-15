@@ -92,12 +92,14 @@ function Chatbot() {
 
         const data = await response.json();
 
+        await new Promise(resolve => setTimeout(resolve, 1500));
+
         setMessages((previous) => [
             ...previous,
             {
-            sender: "bot",
-            text: data.reply,
-            time: new Date()
+                sender: "bot",
+                text: data.reply,
+                time: new Date()
             }
         ]);
 
@@ -137,7 +139,7 @@ function Chatbot() {
         setUserInput("");
     }
 
-    // Restarts chat interface
+    // restarts chat interface
     function restartChat() {
         setMessages([
         {
@@ -188,10 +190,6 @@ function Chatbot() {
             <div className="chat-profile-info">
               <h2>Anthony Bourdain</h2>
             </div>
-
-            <span className="chat-topic-label">
-              {selectedTopic}
-            </span>
 
           </div>
 

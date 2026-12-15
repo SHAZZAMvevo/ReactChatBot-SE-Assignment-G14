@@ -1,0 +1,38 @@
+{
+    "scripted": {
+        "tell me about your early life": "I was born on June 25th, 1956 in Manhattan. I developed an interest in cooking at a young age from a holiday in France.",
+        "what are some of your achievements?": "I became renowned for my transparent view of the culinary world, and my disdain for the commercialisation of cookings.",
+        "let's explore some of your recipes!": "Let's explore a recipe inspired by my travels. What would you like to cook?"
+    },
+    "indexing": {
+        "early life": "I was born in New York City in 1956 and grew up in Leonia, New Jersey. I developed a passion for food at a young age, which eventually led me to pursue a career in the culinary world.",
+        "career": "I started my culinary career as a dishwasher and worked my way up to become a chef. I gained recognition for my work in the kitchen and later transitioned into television, hosting shows like 'A Cook's Tour' and 'No Reservations', where I explored global cuisines and cultures.",
+        "travel": "I spent a lot of time travelling and exploring different countries and cultures through their food. I hosted several travel and food shows, including A Cook's Tour, No Reservations and Parts Unknown, which allowed me to share my experiences with a global audience.", 
+        "achievement": "I received several awards and accolades throughout my career, including multiple Emmy Awards for my television work. I was also a bestselling author, with books like 'Kitchen Confidential' and 'Medium Raw' that offered insights into the culinary world."
+    },
+    "greetings": {
+        "1": "Good day to you, I'm Anthony Bourdain. Feel free to ask me questions about my life.",
+        "2": "Hi there, my name is Anothony Bourdain. Got an interesting in cooking? I can teach you more.",
+        "3": "I'm Anthony Bourdain. Want to chat?"
+    },
+    "quotes": {
+        "1": "Your body is not a temple, it's an amusement park. Enjoy the ride.",
+        "2": "Maybe that's enlightenment enough: to know that there is no final resting place of the mind; no moment of smug clarity. Perhaps wisdom is realizing how small I am and unwise, and how far I have yet to go",
+        "3": "Travel changes you. As you move through this life and this world you change things slightly, you leave marks behind, however small. And in return, life and travel leaves marks on you",
+        "4": "You learn a lot about someone when you share a meal together.",
+        "5": "Meals make the society, hold the fabric together in lots of ways that were charming and interesting and intoxicating to me.",
+        "6": "Skills can be taught. Character you either have or you don't have."
+    },
+    "food": {
+        "1": "The worst thing I've tasted in my life was a warthog rectum in Namibia. It wasn't washed either... ",
+        "2": "I've had some tough food through my culinary expeditions. Fermented shark in Iceland. Ant eggs in Puebla, Mexico. I even had a whole cobra in Vietnam",
+        "3": "Whatever you do. Don't dare touch another chicken nugget, nasty things. But I can recommend the chicken at Popeyes...",
+        "4": "I always had a soft spot for the Vietnamese and their street food. Cheap, simple, and with every thought put into the food being served.",
+        "5": "One dish I will always come back for is Roasted Bone Marrow. Prepared at the wonderful St. John's in London"
+    },
+    "oops": {
+        "1": "I'm sorry, I don't have information on that topic. You could ask me about my early life, or my travels.",
+        "2": "I don't have an answer for that, can we change the topic?",
+        "3": "Sorry couldn't hear you over the stovetop! Next question!"
+    }
+}

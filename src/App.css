@@ -1,4 +1,3 @@
-
 /* ========================================
    global styling
 ======================================== */
@@ -12,7 +11,6 @@ body {
   font-family: Arial, sans-serif;
   background: #D1CCBD;
   color: #566361;
-  overflow-y: hidden;
   overflow-x: hidden;
 }
 
@@ -353,16 +351,20 @@ input:focus-visible {
 
 .typing-indicator {
   display: flex;
-  gap: 5px;
   align-items: center;
-  padding: 18px;
+  gap: 5px;
   width: fit-content;
+  min-width: 65px;
+  padding: 18px;
+  background: #FFFFFF;
 }
 
 .typing-indicator span:not(.visually-hidden) {
+  display: block;
+  flex-shrink: 0;
   width: 7px;
   height: 7px;
-  background: #566361;
+  background: #737B4C;
   border-radius: 50%;
   animation: typing 1s infinite ease-in-out;
 }
@@ -893,6 +895,7 @@ input:focus-visible {
   border-radius: 10px;
   background: #9a9e84;
   box-shadow: 0 15px 15px rgba(0, 0, 0, 0.12);
+  text-align: center;
 }
 
 .recipe-book-title h1{
@@ -901,6 +904,7 @@ input:focus-visible {
   font-weight: 600;
   letter-spacing: 1px;
   padding-top: 25px;
+  text-align: center;
 }
 
 .recipe-book-title h2{
@@ -908,6 +912,7 @@ input:focus-visible {
   color: #EAE6DA;
   font-size: 15px;
   letter-spacing: 1.5px;
+  text-align: center;
 }
 
 .recipe-book-title h4 {
@@ -1387,6 +1392,128 @@ input:focus-visible {
   }
 }
 
+/* ========================================
+   Recipe Cards menu
+======================================== */
+
+.recipe-page {
+  position: relative;
+  min-width: 0;
+  background: #F5F1E7;
+  padding: 35px 25px 60px;
+  min-height: 520px;
+  box-shadow: inset 0 0 20px rgba(100, 80, 50, 0.08);
+}
+
+.recipe-page:first-child {
+  border-right: 1px solid #C5BDAA;
+  background: linear-gradient(to right, #EAE6DA, #F5F1E7);
+}
+
+.recipe-page:last-child {
+  background: linear-gradient(to left, #EAE6DA, #F5F1E7);
+}
+
+.recipe-page-label {
+  color: #737B4C;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.recipe-page h3 {
+  text-align: center;
+  font-size: 28px;
+  color: #3F4038;
+  border-bottom: 1px solid #B8B298;
+  padding-bottom: 15px;
+}
+
+.recipe-page-number {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #945E46;
+  font-size: 13px;
+}
+
+.recipe-page .recipe-page-list {
+  display:list-item;
+  gap: 15px;
+  flex-direction: column;
+  background: #D1CCBD;
+  scrollbar-width: thin;
+  scrollbar-color: #737B4C;
+  overflow-y:auto;
+  overflow-x: hidden;
+  border: 10px solid rgba(86, 99, 97, 0.15);
+  border-radius: 10px;
+  max-height: 600px;
+}
+
+.recipe-page .recipe-page-card {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  box-shadow: none;
+  border: none;
+  border-bottom: 1px solid #D1CCBD;
+  border-radius: 0;
+  background: transparent;
+}
+
+.recipe-page .recipe-card:hover {
+  transform: translateY(-2px);
+  box-shadow: none;
+}
+
+.recipe-page .recipe-card img {
+  height: 110px;
+}
+
+.recipe-page .recipe-card div {
+  padding: 5px 10px;
+}
+
+.recipe-page .recipe-card h4 {
+  font-size: 16px;
+  margin: 5px 0;
+  color:#3F4038;
+}
+
+.recipe-page .recipe-card p {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.recipe-page .recipe-card-footer {
+  margin-top: 5px;
+  padding-top: 5px;
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  .recipe-spread {
+    grid-template-columns: 1fr;
+    padding: 8px;
+  }
+
+  .recipe-page {
+    min-height: auto;
+    padding: 25px 18px 55px;
+  }
+
+  .recipe-page:first-child {
+    border-right: none;
+    border-bottom: 1px solid #C5BDAA;
+  }
+
+  .recipe-contents-decoration {
+    margin: 35px 0;
+  }
+}
 
 /* ========================================
    modern chatbot styling
@@ -1856,4 +1983,17 @@ input:focus-visible {
     font-size: 13px;
     padding: 8px 10px;
   }
+}
+
+/* ========================================
+    keyboard navigation focus styling
+======================================== */
+
+.nav-link:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #945E46;
+  outline-offset: 4px;
+  border-radius: 4px;
 }

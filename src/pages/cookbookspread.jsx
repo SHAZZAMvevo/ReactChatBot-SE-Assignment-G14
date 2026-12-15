@@ -9,6 +9,12 @@ import '../App.css';
   function CookbookSpread() {
     const navigate = useNavigate();
 
+    /*const [num, setNum] = useState([]);
+    const last = useRef(null);
+    useEffect(() => {
+    last.current.scrollIntoView({ behavior: 'smooth' });
+    }, [num]);
+*/
     return (
        <main className="recipe-book-page">
 
@@ -24,9 +30,9 @@ import '../App.css';
 
           </div>
 
-          <div className="recipe-book-heading">
-            <h2>Anthony Bourdain's Recipe Book</h2>
-            <p>A collection of flavours from around the world.</p>
+          <div className="recipe-book-title">
+            <h1>Anthony Bourdain's Recipe Book</h1>
+            <h2>A collection of flavours from around the world.</h2>
           </div>
 
           <div className="book-spread">
@@ -50,11 +56,22 @@ import '../App.css';
 
             </div>
 
-            <div className="book-page">
 
-              <p className="book-page-label">RECIPES FROM AROUND THE WORLD</p>
 
-              <div className="recipe-list">
+
+
+
+
+
+
+
+
+
+            <div className="recipe-page">
+
+              <p className="recipe-page-label">RECIPES FROM AROUND THE WORLD</p>
+
+              <div className="recipe-page-list">
 
                 {recipes.map((recipe, index) => (
                   <button
@@ -74,7 +91,6 @@ import '../App.css';
 
                       <div className="recipe-card-footer">
                         <span>View Recipe →</span>
-                        <span>Page {recipe.page}</span>
                       </div>
                     </div>
                   </button>

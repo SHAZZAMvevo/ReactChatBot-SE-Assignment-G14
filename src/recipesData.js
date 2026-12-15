@@ -2,7 +2,6 @@ export const recipes = [
     {
       title: "Beef Bourguignon",
       category: "French Cuisine",
-      page: 3,
       description: "A rich French beef stew, slow-cooked with red wine, vegetables and herbs.",
       image: "/images/beef-bourguignon.jpg",
       time: "3 hours",
@@ -30,7 +29,6 @@ export const recipes = [
     {
       title: "Vietnamese Pho",
       category: "Vietnamese Cuisine",
-      page: 4,
       description: "A fragrant noodle soup with aromatic broth, herbs and rice noodles.",
       image: "/images/pho.jpg",
       time: "2 hours",
@@ -58,7 +56,6 @@ export const recipes = [
     {
       title: "Spaghetti Aglio e Olio",
       category: "Italian Cuisine",
-      page: 5,
       description: "A simple Italian pasta dish with garlic, olive oil and chilli.",
       image: "/images/aglio-olio.jpg",
       time: "20 minutes",
@@ -78,6 +75,87 @@ export const recipes = [
         "Add the chilli flakes and cook briefly without burning the garlic.",
         "Add the cooked spaghetti and a little pasta water.",
         "Toss together and finish with fresh parsley."
+      ]
+    },
+    {
+      title: "Lorem ipsum dolor",
+      category: "Lorem ipsum",
+      description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae lacus et massa rutrum eleifend.",
+      image: "/images/soup.jpg",
+      time: "4 hours",
+      ingredients: [
+        "800g Lorem ipsum",
+        "150g Aenean",
+        "Sed odio orci",
+        "1 tincidunt ",
+        "Nunc interdum",
+        "aliquam id nisl quis",
+        "Etiam vel accumsan",
+        "200g Nullam",
+        "Etiam vel accumsan",
+        "ullamcorper"
+      ],
+      instructions: [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "Ut vitae lacus et massa rutrum eleifend.",
+        "Vestibulum pellentesque egestas tristique. ",
+        "Nunc interdum nunc et tempor commodo.",
+        "Ut consequat, est vel congue vulputate, nunc mi dignissim massa, eu dignissim nisl ante ut augue.",
+        "Vivamus bibendum nibh est. Aenean fringilla et nunc eget consectetur."
+      ]
+    },
+    {
+      title: "Lorem ipsum dolor",
+      category: "Lorem ipsum",
+      description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae lacus et massa rutrum eleifend.",
+      image: "/images/granola.jpg",
+      time: "30 Minutes",
+      ingredients: [
+        "800g Lorem ipsum",
+        "150g Aenean",
+        "Sed odio orci",
+        "1 tincidunt ",
+        "Nunc interdum",
+        "aliquam id nisl quis",
+        "Etiam vel accumsan",
+        "200g Nullam",
+        "Etiam vel accumsan",
+        "ullamcorper"
+      ],
+      instructions: [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "Ut vitae lacus et massa rutrum eleifend.",
+        "Vestibulum pellentesque egestas tristique. ",
+        "Nunc interdum nunc et tempor commodo.",
+        "Ut consequat, est vel congue vulputate, nunc mi dignissim massa, eu dignissim nisl ante ut augue.",
+        "Vivamus bibendum nibh est. Aenean fringilla et nunc eget consectetur."
+      ]
+    },
+    {
+      title: "Lorem ipsum dolor",
+      category: "Lorem ipsum",
+      description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae lacus et massa rutrum eleifend.",
+      image: "/images/cheesecake.jpg",
+      time: "1 hour",
+      ingredients: [
+        "800g Lorem ipsum",
+        "150g Aenean",
+        "Sed odio orci",
+        "1 tincidunt ",
+        "Nunc interdum",
+        "aliquam id nisl quis",
+        "Etiam vel accumsan",
+        "200g Nullam",
+        "Etiam vel accumsan",
+        "ullamcorper"
+      ],
+      instructions: [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "Ut vitae lacus et massa rutrum eleifend.",
+        "Vestibulum pellentesque egestas tristique. ",
+        "Nunc interdum nunc et tempor commodo.",
+        "Ut consequat, est vel congue vulputate, nunc mi dignissim massa, eu dignissim nisl ante ut augue.",
+        "Vivamus bibendum nibh est. Aenean fringilla et nunc eget consectetur."
       ]
     }
 ]

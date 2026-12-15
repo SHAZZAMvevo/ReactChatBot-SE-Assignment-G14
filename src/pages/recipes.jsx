@@ -92,10 +92,6 @@ if (!recipe) {
                 ← Previous Recipe
             </button>
 
-            <span>
-                Page {recipe.page}
-            </span>
-
             <button
                 onClick={() => navigate(`/recipes/${selectedRecipe + 1}`)}
                 disabled={selectedRecipe === recipes.length - 1}
